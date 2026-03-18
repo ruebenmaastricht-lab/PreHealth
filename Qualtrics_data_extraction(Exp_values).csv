@@ -1,0 +1,480 @@
+Status,Progress,Duration (in seconds),Finished,ResponseId,DistributionChannel,UserLanguage,QID59,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q8_1_TEXT,Q8_2_TEXT,Q9,Q10,Q10_5_TEXT,Q11,Q12,Q13,Q13_7_TEXT,Q14,Q15,Q16,Q17,Q18,Q19,Q20,Q21,Q22,Q22_7_TEXT,Q23,Q24,Q25,Q26,Q27,Q28,Q29,Q30,Q30_7_TEXT,Q31,Q32,Q33,Q34,Q35,Q36,Q36_7_TEXT,Q37,Q38,Q39,Q40,Q41_1,Q41_2,Q41_3,Q42,Q42_8_TEXT,Q44
+Response Type,Progress,Duration (in seconds),Finished,Response ID,Distribution Channel,User Language,I have read the information letter about the study and the use of my data. I have had the opportunity to ask questions. I have been able to think about my participation.,What is your age?,What is your biological sex?,What is your relationship status?,Do you have children?,"If yes, are they your biological children?",What is your current/highest level of education?,In which country did you do most of your education?,Do you work or study in healthcare or a related field? - Selected Choice,"Do you work or study in healthcare or a related field? - Yes, I study (specify your field): - Text","Do you work or study in healthcare or a related field? - Yes, I work (specify your field): - Text",Have you or someone you know personally experienced difficulties with getting pregnant?,"Disclaimer: This question addresses personal and sensitive topics.
+
+Which difficulties have you or someone you know encountered (more than one answer is possible)? - Selected Choice","Disclaimer: This question addresses personal and sensitive topics.
+
+Which difficulties have you or someone you know encountered (more than one answer is possible)? - Other (please specify): - Text",Have you heard of non-invasive prenatal testing (NIPT)?,Have you/your partner undergone NIPT?,Where did you learn about NIPT? (you can choose multiple options.) - Selected Choice,Where did you learn about NIPT? (you can choose multiple options.) - Other (please specify): - Text,What is the main goal of NIPT?,How is the NIPT performed?,When is it preferred to perform the NIPT during pregnancy?,What are the risks of NIPT?,What should be done after the detection of a genetic abnormality by NIPT?,How reliable is an abnormal NIPT result?,Have you heard of in vitro fertilization (IVF)?,Have you/your partner undergone IVF?,Where did you learn about IVF? (You can choose multiple options) - Selected Choice,Where did you learn about IVF? (You can choose multiple options) - Other (please specify): - Text,What does IVF mean?,How does a woman's age affect the success rate of IVF?,What do you think is the approximate success rate (%) of the first IVF cycle?,Is IVF only for treating female infertility?,Do babies born through IVF have a higher risk of health or developmental issues?,Have you heard of preimplantation genetic testing (PGT)?,Have you/your partner undergone PGT?,Where did you learn about PGT ? (you can choose multiple options) - Selected Choice,Where did you learn about PGT ? (you can choose multiple options) - Other (please specify): - Text,What do you think PGT means?,Can PGT be performed in a naturally conceived pregnancy (fertilization occurring inside the body)?,How is the PGT test for inherited genetic disorders conducted?,Have you heard of Preconception Carrier genetic Testing (PCT)?,Have you/your partner undergone PCT?,Where did you learn about PCT ? (you can choose multiple options) - Selected Choice,Where did you learn about PCT ? (you can choose multiple options) - Other (please specify): - Text,What is the main goal of PCT?,How is the PCT performed?,When is it recommended to perform PCT?,What are the potential drawbacks or risks of PCT?,To what extent do you agree with the following statement? - Having clear information about the genetic health of my baby helps me feel more in control during pregnancy.,To what extent do you agree with the following statement? - I worry that knowing too much about the potential health risks of my baby could make me feel more anxious.,"To what extent do you agree with the following statement? - When I find it hard to understand genetic testing information, I feel less motivated to learn more about it.",What would make it hard for you to use or understand these technologies? - Selected Choice,What would make it hard for you to use or understand these technologies? - Other (please specify): - Text,"Thank you for filling in the questionnaire! If you would like the chance to win a €50 giftcard of your choice, please enter your email address below:"
+0,100,558,1,R_2qdCgAa8PNuK9x1,anonymous,EN,"1,2",24,2,1,2,,4,,3,,,2,"1,3,4",,4,,,,,,,,,,1,2,"2,4",,2,4,2,1,2,2,,,,,,,2,,,,,,,,2,5,4,"1,2,3",,
+1,100,6962,1,R_2pLSi7kqRemCtlz,preview,NL,"1,2",,3,4,3,,4,,4,,,4,,,3,5,"2,3",,3,2,2,4,4,3,1,2,"2,4",,2,1,5,2,3,1,2,3,,1,2,3,1,2,3,,1,1,2,3,4,4,4,8,waar gaat dit over?,
+0,100,344,1,R_8pE841f17jlBx6D,anonymous,EN,"1,2",7,2,1,2,,3,104,3,,,3,,,4,,,,,,,,,,1,2,2,,2,1,3,2,1,2,,,,,,,2,,,,,,,,3,3,3,2,,
+0,100,123,1,R_2i9UyAEkIz7EkE4,anonymous,EN,"1,2",,2,2,2,,3,150,3,,,2,"1,2",,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,5,5,"1,2",,
+0,100,281,1,R_238K62Gc07U78oV,anonymous,EN,"1,2",7,2,1,2,,3,150,3,,,3,,,4,,,,,,,,,,1,2,7,-,4,1,5,3,3,1,2,2,,1,3,5,2,,,,,,,,3,3,3,2,,
+0,100,441,1,R_2Op6nVFoN6iUXuf,anonymous,NL,"1,2",7,2,1,2,,3,133,1,Verloskunde ,,2,2,,3,6,6,,"2,3",2,2,3,2,3,1,2,6,,2,1,1,2,2,2,,,,,,,1,2,6,,1,1,3,3,2,4,5,4,,
+0,100,414,1,R_89dmgJZaWcwX9KH,anonymous,EN,"1,2",8,2,2,2,,3,133,1,Midwifery,,2,4,,3,5,6,,3,2,2,3,2,1,1,2,4,,2,1,3,2,1,1,2,6,,1,2,3,2,,,,,,,,3,5,3,2,,
+0,100,280,1,R_2QSPubh9nKaqUlQ,anonymous,NL,"1,2",,2,2,2,,3,133,1,Verloskunde,,3,,,3,6,"3,5,6",,3,2,2,3,2,3,1,2,"4,6",,2,4,5,2,2,2,,,,,,,1,2,6,,1,1,2,3,6,3,2,8,Niet lastig ,
+0,100,261,1,R_239pUw02VFXg0FP,anonymous,NL,"1,2",5,2,2,2,,2,133,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,1,2,2,,4,5,4,4,4,4,4,"1,2,4",,
+0,100,480,1,R_8aOED7bqio3rXFy,anonymous,NL,"1,2",,2,2,2,,3,133,1,Verloskunde,,2,1,,3,5,6,,3,2,2,3,2,3,1,2,"2,4,6",,2,1,3,1,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,2,6,4,2,,
+0,100,331,1,R_8UeZ6cnYy6CkAeD,anonymous,NL,"1,2",,2,2,2,,3,133,1,Verloskunde,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,5,2,2,2,,,,,,,1,2,6,,1,1,2,3,4,4,4,4,,
+0,100,805,1,R_8uZCcRm6okyki6V,anonymous,NL,"1,2",45,1,3,1,1,2,133,3,,,2,5,Geen,3,5,4,,2,2,5,4,4,4,1,2,4,,2,1,5,3,3,2,,,,,,,2,,,,,,,,4,3,4,2,,
+0,100,251,1,R_2r7gdQvQ7C09TxG,anonymous,EN,"1,2",8,2,1,2,,2,133,3,,,3,,,4,,,,,,,,,,1,2,6,,2,1,5,2,3,2,,,,,,,2,,,,,,,,2,3,3,2,,
+0,100,338,1,R_8el4Bdy3KxrXiaT,anonymous,NL,"1,2",6,2,2,2,,1,133,1,Verloskunde ,,2,6,,3,4,6,,3,2,2,3,2,3,1,2,"2,3,6",,2,1,5,1,3,2,,,,,,,2,,,,,,,,2,4,5,"3,4",,karlijnsmulders@icloud.com
+0,100,201,1,R_2rS5i7xVGqOMWKB,anonymous,NL,"1,2",7,2,2,2,,3,133,3,,,3,,,4,,,,,,,,,,1,2,"1,2",,3,1,5,1,3,2,,,,,,,2,,,,,,,,2,3,3,"2,4",,
+0,100,332,1,R_2XtZg3VrYC3WZ69,anonymous,NL,"1,2",,2,1,2,,3,133,1,Verloskunde,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"2,3,6",,2,1,1,2,2,2,,,,,,,1,2,6,,1,1,2,3,4,5,3,8,,
+0,100,1467,1,R_20Z47iGmgi95dU1,anonymous,NL,"1,2",,2,2,2,,1,133,1,Verloskunde,,2,1,,3,6,"3,6",,3,2,2,3,2,3,1,2,"3,6",,2,1,1,2,2,1,2,6,,2,2,3,1,2,6,,1,1,2,3,3,4,6,8,Geen van alle,2101427gerrits@zuyd.nl
+0,100,1585,1,R_8LMgQqPWHY1kjeN,anonymous,NL,"1,2",7,2,2,2,,3,133,1,verloskunde,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,2,2,2,1,2,2,,2,2,3,1,2,6,,1,1,2,3,2,5,5,8,,marieke.geelen@home.nl
+0,100,1602,1,R_2RPbpfFPDZnc6JC,anonymous,NL,"1,2",9,2,2,2,,3,133,1,Verloskunde,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"2,6,7",Boeken ,2,1,1,2,2,1,2,6,,1,2,3,1,2,7,Niet zeker,1,1,2,3,3,6,4,4,,puck_koning@hotmail.com
+0,100,424,1,R_8hYdjd16SfWcXmo,anonymous,NL,"1,2",,2,1,2,,1,133,1,Verloskunde,,3,,,3,6,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,1,2,6,,1,2,2,1,2,6,,1,1,2,3,3,3,6,8,,
+0,100,3297,1,R_8vg9fNYCfHbi0p3,anonymous,NL,"1,2",11,2,2,1,1,2,133,3,,,2,6,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,4,4,4,7,,
+0,100,516,1,R_2dFfCJ2G2TjYU10,anonymous,NL,"1,2",,2,2,2,,1,29,2,,Kinderopvang 0-3 jaar,3,,,3,4,"2,3,5",,3,2,2,3,2,3,1,2,4,,2,1,5,1,2,2,,,,,,,1,2,2,,4,5,2,4,2,6,3,8,,
+0,100,506,1,R_2LbwKjMNuPnWzU5,anonymous,NL,"1,2",,2,2,2,,3,133,3,,,3,,,4,,,,,,,,,,1,2,2,,3,1,5,2,3,2,,,,,,,2,,,,,,,,3,3,3,"2,3,4,7",,siennaheijkoop@hotmail.nl
+0,100,215,1,R_2dG5PjT4YvsPEws,anonymous,NL,"1,2",,2,3,1,1,2,133,3,,,2,5,Ixxi,4,,,,,,,,,,1,2,1,,3,1,1,2,2,2,,,,,,,2,,,,,,,,2,4,2,2,,
+0,100,556,1,R_8fpQLQNxCPwrqta,anonymous,NL,"1,2",2,2,1,2,,1,133,3,,,2,"1,2,4,5",buiten baarmoederlijke zwangerschap,4,,,,,,,,,,1,2,"2,4,6",,2,1,3,2,2,2,,,,,,,2,,,,,,,,2,5,5,8,niks maakt het lastig heb me er alleen nooit over ingelezen,margje.geelen@ziggo.nl
+0,100,513,1,R_2nNnrVsF1lAqnOv,anonymous,NL,"1,2",,2,3,1,1,2,133,2,,Ziekenhuis telefonie poli,2,5,Nee,3,5,7,Via mijn werk; ik plan afspraken hiervoor,2,2,2,3,4,4,1,2,4,,2,4,2,3,3,2,,,,,,,2,,,,,,,,4,4,4,8,nvt,vivwillems63@gmail.com
+0,100,1840,1,R_8LjdivrZ6yJnl63,anonymous,NL,"1,2",7,2,1,2,,3,133,1,Verloskunde ,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,2,3,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,3,3,"1,2,7",,2101110scheele@zuyd.nl
+0,100,661,1,R_8343vg4tJBynurW,anonymous,NL,"1,2",8,2,1,2,,3,133,1,"Social work, beschermd wonen - jongeren",,3,,,3,5,4,,3,4,5,4,2,4,1,2,4,,2,1,5,1,1,2,,,,,,,1,2,4,,1,5,2,4,4,6,3,2,,
+0,100,40124,1,R_8ojPwR1xqPB9r0Y,anonymous,EN,"1,2",,2,2,2,,3,104,3,,,3,,,4,,,,,,,,,,1,2,"1,2",,2,3,1,2,1,2,,,,,,,1,2,2,,1,1,2,3,3,2,3,"3,7",,
+0,100,1864,1,R_2BxPeJxUufW7uci,anonymous,EN,"1,2",,2,2,1,1,1,104,2,,I'm a doctor,2,1,,3,5,"3,5",,3,2,2,2,1,3,1,2,"1,2,3,6",,2,3,2,1,2,2,,,,,,,2,,,,,,,,3,4,4,2,,
+0,100,505,1,R_85LvWDns9cWPUA9,anonymous,NL,"1,2",,2,2,2,,3,133,1,Verloskunde ,,3,,,3,5,"3,6",,3,2,2,3,2,3,1,2,"3,6",,2,1,1,2,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,3,2,2,,
+0,100,357,1,R_2SktLxaiXQlLfy1,anonymous,NL,"1,2",,2,2,2,,4,133,3,,,3,,,4,,,,,,,,,,1,2,1,,3,1,1,3,3,2,,,,,,,2,,,,,,,,2,4,3,2,,isa.olders@hotmail.com
+0,100,347,1,R_8VxCGNfX8UNy6Rz,anonymous,NL,"1,2",7,2,2,2,,3,133,1,Verloskunde,,2,6,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,1,2,6,,1,1,2,3,3,3,5,7,,
+0,100,232,1,R_81j8Yl49z3aQHiT,anonymous,EN,"1,2",7,1,2,2,,3,104,3,,,3,,,4,,,,,,,,,,1,2,"2,3,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,4,"1,7",,maxjarinovsky@gmail.com
+0,100,179,1,R_8mS8yvNsaxJraBr,anonymous,NL,"1,2",8,2,2,2,,3,133,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,3,5,"2,4",,Lotjedam@gmail.com 
+0,100,250,1,R_82DMnrsZTeM3uCb,anonymous,NL,"1,2",2,2,1,2,,1,133,1,Verloskunde,,2,5,Niets,4,,,,,,,,,,1,2,2,,2,1,2,2,3,2,,,,,,,2,,,,,,,,2,3,4,2,,fbartelse@icloud.com
+0,100,294,1,R_8bkibTr1RYxuOCR,anonymous,NL,"1,2",4,2,1,2,,3,133,1,Verloskunde,,2,"1,3",,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,1,2,6,,1,5,2,3,2,3,6,"3,6",,
+0,100,303,1,R_2CNLUfwII4traJb,anonymous,NL,"1,2",5,2,2,2,,3,133,1,Verloskunde,,3,,,3,6,"3,4,6",,3,2,2,3,2,3,1,3,6,,2,1,2,1,2,2,,,,,,,1,3,6,,1,1,2,3,2,5,4,2,,
+0,100,348,1,R_8qw63DkHFBSnMJz,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Verloskunde,,2,5,geen,3,5,"2,3,5",,"2,3",2,5,4,2,4,1,2,"3,4",,4,1,3,2,2,2,,,,,,,2,,,,,,,,4,3,2,1,,
+0,100,334,1,R_8jfIeAWaMade6m5,anonymous,NL,"1,2",2,2,1,2,,1,133,1,Verloskunde ,,3,,,3,6,"3,6",,"2,3",2,5,3,4,3,1,2,4,,2,1,5,2,2,2,,,,,,,1,2,4,,1,1,2,3,3,5,5,1,,Aukjevanvinkenroye21@gmail.com
+0,100,390,1,R_8kogjeiViRhwxHP,anonymous,NL,"1,2",3,2,1,2,,1,133,1,verloskunde,,3,,,3,5,"2,3,4",,3,1,3,4,2,3,1,2,"2,3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,4,4,,
+0,100,344,1,R_82s0apkluh8kRyt,anonymous,NL,"1,2",7,2,1,2,,3,133,1,Verloskunde,,2,2,,3,5,"3,6",,3,2,2,3,2,3,1,2,"4,6",,2,3,2,2,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,5,4,"1,2,4",,2400804heuvel@zuyd.nl
+0,100,590,1,R_2vLK0hTbFafQ2vT,anonymous,NL,"1,2",4,2,1,2,,1,133,1,verloskunde,,3,,,3,6,6,,"2,3",2,2,3,2,3,1,2,6,,2,1,2,2,2,1,2,6,,1,2,5,1,2,6,,1,1,2,3,5,3,2,8,,
+0,100,392,1,R_2oz2pCoPGwJpwsx,anonymous,NL,"1,2",3,2,1,2,,3,133,1,verloskunde,,3,,,3,5,"3,4,6",,3,2,2,3,2,3,1,2,"2,3,6",,2,1,1,2,3,2,,,,,,,1,2,2,,1,1,2,3,3,5,5,8,,noa.roestvan@gmail.com
+0,100,671,1,R_8laxwbpXumsvaaf,anonymous,NL,"1,2",2,2,1,2,,3,133,1,Verloskunde ,,3,,,3,6,"2,4,6",,3,4,2,3,2,3,1,2,"2,4,7",Middelbare school ,2,1,1,1,2,2,,,,,,,1,3,2,,1,1,2,3,2,3,4,1,,
+0,100,652,1,R_2IW8heQ0PIYoalj,anonymous,NL,"1,2",6,2,2,2,,3,133,1,verloskunde,,3,,,3,6,6,,"2,3,4",2,2,3,2,3,1,2,6,,2,1,2,2,2,2,,,,,,,1,2,6,,1,1,2,3,2,4,5,4,,2101049geraats@zuyd.nl
+0,100,739,1,R_8KusPD0dkXewJAC,anonymous,NL,"1,2",7,2,2,2,,1,76,1,verloskunde ,,3,,,3,5,6,,"2,3",2,2,3,2,3,1,2,2,,2,1,3,2,3,2,,,,,,,1,2,6,,1,1,2,3,2,5,6,4,,teulingevy@gmail.com 
+0,100,464,1,R_8OT5TVZDUt54ctH,anonymous,NL,"1,2",2,2,1,2,,1,133,1,Verloskunde,,3,,,3,6,"2,4,6",,3,5,5,2,4,4,1,2,4,,2,1,5,2,3,2,,,,,,,2,,,,,,,,2,4,6,2,,Teuwen08@gmail.com
+0,100,419,1,R_2vkxiYQtucE5rLK,anonymous,NL,"1,2",2,2,2,2,,3,133,1,Verloskundige ,,3,,,3,5,"3,4,6",,3,2,2,3,2,3,1,2,"3,4,6",,2,1,1,2,2,2,,,,,,,1,2,2,,1,1,2,3,3,3,5,"2,4",,korversf@gmail.com
+0,100,452,1,R_21G9mnOWtnQSwWl,anonymous,NL,"1,2",6,2,1,2,,1,133,1,verloskunde ,,3,,,3,6,"3,6",,3,2,2,3,2,3,1,2,2,,2,1,1,3,3,2,,,,,,,1,2,2,,1,1,2,3,3,3,5,3,,
+0,100,540,1,R_8fpTADM8DegqpKB,anonymous,NL,"1,2",3,2,1,2,,3,133,1,Verloskunde,,3,,,3,5,"1,4,6",,"2,3",2,2,3,2,3,1,2,"1,2",,3,1,5,3,3,2,,,,,,,1,2,1,,1,1,2,3,5,3,6,8,,Lottesande07@gmail.com
+0,100,287,1,R_28BZh76D6toLu1q,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Verloskunde,,3,,,3,6,"2,3,4",,3,2,2,3,2,3,1,2,"2,3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,5,5,1,,
+0,100,831,1,R_8eP2AuZKsMv1Q6J,anonymous,NL,"1,2",35,2,3,1,1,2,133,1,verloskunde,,2,5,geen,3,5,"3,6",,3,2,2,3,2,3,1,2,4,,2,1,5,1,1,2,,,,,,,1,1,5,,1,1,2,3,6,6,6,8,,2400397berbers@zuyd.nl
+0,100,342,1,R_8kADsZKaY9Qyst4,anonymous,NL,"1,2",6,2,1,2,,3,133,1,Verloskunde ,,3,,,3,6,"2,3,4,5,6",,3,2,2,3,2,3,1,2,"2,3,4,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,5,6,1,,2200768lenders@zuyd.nl
+0,100,2675,1,R_8fiEjSMRimpMqvm,anonymous,NL,"1,2",7,2,2,2,,2,133,1,Verloskunde,,2,5,Ik be nog niet aan het proberen.,3,5,"2,3,4,5,6",,3,2,2,3,2,3,1,2,"2,3,4,5,6",,3,1,5,2,3,2,,,,,,,2,,,,,,,,2,5,6,8,Niet naar gezocht,
+0,100,665,1,R_8kdMyyEmcp8dwNj,anonymous,NL,"1,2",7,2,2,2,,3,133,1,Geboortezorg,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,3,2,,,,,,,1,2,6,,1,1,4,3,2,5,6,8,,
+0,100,192,1,R_8iDqS6Y1TF5iUZb,anonymous,NL,"1,2",3,2,1,2,,3,133,1,Verloskunde,,3,,,4,,,,,,,,,,1,2,6,,2,1,1,3,2,1,2,2,,1,1,2,2,,,,,,,,2,5,5,3,,
+0,100,543,1,R_2JVLRE2zR9M3eQ9,anonymous,NL,"1,2",5,2,1,2,,1,133,1,Verloskunde,,3,,,3,6,"2,3,4,6",,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,5,2,1,1,2,6,,2,2,3,1,2,6,,1,1,2,3,2,3,2,"1,2",,ciravisser@gmail.com
+0,100,532,1,R_8fxL6PEhTuK7kux,anonymous,NL,"1,2",6,2,2,2,,1,133,1,Verloskunde,,3,,,3,5,"3,4,6",,3,2,2,3,2,3,1,2,"3,6",,2,1,2,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,3,5,8,Het zou lastig zijn te gebruiken omdat ik het lastig zou vinden om te bepalen wat je doet met een afwijkende uitslag.,2200091hasselmann@zuyd.nl
+0,100,596,1,R_22eSbC0W6nYCAek,anonymous,NL,"1,2",2,2,1,2,,1,133,1,Verloskunde,,3,,,4,,,,,,,,,,1,2,"1,2,4,7",Tijdens biologie lessen op het VWO,2,1,5,2,2,2,,,,,,,1,2,7,Tijdens de biologielessen op het VWO,1,1,2,3,3,2,5,1,,
+0,100,641,1,R_8fbIsdJxupin2Kt,anonymous,NL,"1,2",4,2,1,2,,1,133,1,Verloskunde,,2,5,Niks,3,6,"3,4,5,6",,3,5,5,4,4,4,1,3,6,,3,1,1,2,2,2,,,,,,,1,3,6,,1,5,4,4,2,4,2,"1,2",,sophie.vdpas@gmail.com
+0,100,342,1,R_8CBcEYugeScpM4P,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Verloskunde,,2,3,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,1,2,6,,1,1,2,3,3,3,3,4,,vanwijkjulia@gmail.com
+0,100,112,1,R_2KWJ2wKck3WHB8B,anonymous,NL,"1,2",3,2,2,2,,3,133,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,5,4,7,,
+0,100,481,1,R_8f7jPZSRsMfSF8Z,anonymous,EN,"1,2",25,2,3,1,1,4,104,2,,,2,"1,3",,3,5,4,,3,2,2,3,1,3,1,2,"3,4",,2,1,1,2,1,2,,,,,,,2,,,,,,,,4,3,3,"1,7",,
+0,100,932,1,R_2AFPMoMymRQJp3E,anonymous,EN,"1,2",23,2,3,1,1,4,104,2,,Pharmacy,3,,,3,5,2,,3,2,2,3,2,3,1,2,"2,3",,2,1,1,2,2,1,2,3,,1,3,3,2,,,,,,,,3,3,5,7,,
+0,100,268,1,R_23D63YCZlavtpog,anonymous,EN,"1,2",15,2,3,1,1,3,104,3,,,2,"1,2",,4,,,,,,,,,,1,2,"2,6",,2,3,5,2,3,2,,,,,,,2,,,,,,,,4,2,3,"2,3,6",,
+0,100,222,1,R_2r3tVZjAWlf2j8P,anonymous,EN,"1,2",10,2,3,1,1,1,104,3,,,1,5,Had to use special drugs,4,,,,,,,,,,1,2,"2,4",,4,1,1,2,2,2,,,,,,,2,,,,,,,,3,2,3,"4,5",,zuzu2022@inbox.lv
+0,100,416,1,R_8w0FNTKpebwzng8,anonymous,EN,"1,2",12,1,2,1,1,3,104,1,Preschool,,3,,,3,4,"3,5",,"1,3",2,2,3,2,3,1,2,2,,3,4,5,3,3,2,,,,,,,2,,,,,,,,3,3,3,"1,2",,
+0,100,347,1,R_8r3sKIIvKXRuhOG,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Verloskunde,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,4,5,2,3,2,,,,,,,2,,,,,,,,3,4,5,8,,
+0,100,183,1,R_8wGhlGm6ha6rV9h,anonymous,EN,"1,2",11,2,1,1,1,2,104,3,,,1,1,,4,,,,,,,,,,1,2,"1,2",,2,4,1,3,3,2,,,,,,,2,,,,,,,,2,3,6,7,,brendaveiskate@gmail.com
+0,100,146949,1,R_2zrl06v3pH2QjL3,anonymous,NL,"1,2",10,2,2,2,,3,133,1,Verloskunde,,2,"1,2,3,4",,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,5,3,1,1,2,6,,1,2,2,1,2,6,,1,1,2,3,2,6,2,2,,Gierro_akkrum@icloud.com
+0,100,866,1,R_8sh9zrNvvh5FMws,anonymous,NL,"1,2",10,1,2,2,,2,133,1,Bewegingsagoog,,2,4,,3,5,3,,3,2,2,4,2,3,1,2,3,,3,1,1,1,1,2,,,,,,,1,2,3,,1,1,2,3,2,6,6,2,,Paula_willems@outlook.com
+0,100,85335,1,R_2cUNJEwLmlkDfNg,anonymous,NL,"1,2",3,2,1,2,,1,133,1,verloskunde,,3,,,3,6,6,,3,2,2,3,2,3,1,2,"2,6",,2,1,5,3,2,2,,,,,,,1,2,2,,1,1,2,3,3,3,5,7,,
+0,100,506,1,R_2rxodzLv8W303I3,anonymous,NL,"1,2",6,2,1,2,,1,133,1,verloskunde,,3,,,3,5,6,,3,1,2,1,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,1,2,6,,1,1,2,3,3,4,5,"3,4",,
+0,100,171180,1,R_2sEhsd3vbuYNC5b,anonymous,NL,"1,2",4,2,1,2,,3,133,1,verloskunde,,2,6,,3,6,"3,4",,3,5,5,3,2,3,1,2,"1,4",,2,1,1,3,2,2,,,,,,,1,2,2,,1,1,2,3,2,2,5,1,,femkegeurts2006@gmail.com
+0,100,276,1,R_8EmvcWh1CUX3ns8,anonymous,EN,"1,2",18,2,3,1,1,3,104,3,,,2,"3,4",,4,,,,,,,,,,1,2,"1,2,4",,2,1,1,2,1,2,,,,,,,2,,,,,,,,3,3,3,2,,
+0,100,475,1,R_8vjettDu89jGXva,anonymous,EN,"1,2",18,2,3,1,1,4,104,2,,Medicine,2,1,,3,5,"2,3,6",,3,2,2,3,2,2,1,2,"2,3,6",,2,1,1,1,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,3,4,4,,
+0,100,233,1,R_2op8MxW2dAyXSjx,anonymous,NL,"1,2",4,2,1,2,,1,133,1,verloskunde,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,4,3,5,8,,terbruggesofia@gmail.com
+0,100,771,1,R_2YgCv1cEJqicN4D,anonymous,EN,"1,2",9,2,1,2,,1,133,1,Midwifery,,2,"3,4,5",This person was not able to conceive and has regretfully never had any children despite their wish to.,3,5,6,,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,1,2,3,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,5,5,1,,Saffrijnhuijzer@hotmail.com
+0,100,220,1,R_2pLYWds9bjPyOAh,anonymous,NL,"1,2",6,2,2,2,,1,133,1,Gezondheidswetenschappen ,,3,,,3,5,6,,"2,3",2,2,3,2,3,1,2,6,,2,1,1,2,2,2,,,,,,,2,,,,,,,,2,3,5,2,,rosajordana04@gmail.com
+0,100,417,1,R_2hT6CBYuuXZlHaN,anonymous,NL,"1,2",25,2,3,1,2,3,133,2,,Gehandicaptenzorg ,1,"1,2,3",,3,4,"2,3",,3,2,2,3,2,3,1,1,"1,2,3,4,5",,2,1,1,2,2,1,2,4,,1,2,3,1,1,3,,1,1,2,3,4,5,5,8,Het is niet lastig voor mij,
+0,100,748,1,R_29jkeu0kcFwJRqY,anonymous,EN,"1,2",5,2,2,2,,3,29,1,Biomedical sciences,,2,"1,3,4",,3,5,6,,3,2,2,3,2,3,1,2,"4,6",,2,1,1,2,2,2,,,,,,,2,,,,,,,,2,4,5,3,,Eva.pap.7@outlook.com
+0,100,251,1,R_2V3zMqAeyYpSLNn,anonymous,EN,"1,2",5,2,1,2,,1,94,3,,,2,"1,4",,4,,,,,,,,,,1,2,6,,3,1,1,3,2,2,,,,,,,2,,,,,,,,2,5,3,"2,4",,gaia_longhi@icloud.com
+0,100,583,1,R_8qr4czWjEtxW7DC,anonymous,EN,"1,2",5,2,1,2,,1,111,1,Biomedical Sciencea,,2,1,,3,5,6,,3,2,5,3,2,3,1,2,6,,2,3,5,2,1,1,2,6,,1,2,3,2,,,,,,,,3,4,4,"2,4",,vic.meurisse@gmail.com
+0,100,174,1,R_2BqVzfHZlfCwStO,anonymous,EN,"1,2",8,1,2,2,,1,133,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,5,3,"2,7",,
+0,100,534,1,R_5rGK1Blu9r8NjqX,anonymous,NL,"1,2",26,2,1,1,1,1,133,3,,,2,5,N.v.t,3,5,5,,2,1,3,3,2,3,1,2,4,,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,4,4,4,,
+0,100,558,1,R_21qEQ5SkesOi6kh,anonymous,NL,"1,2",47,2,3,1,1,3,133,3,,,3,,,3,5,"1,2,7",Krant,3,2,2,3,2,4,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,5,5,8,Ik hoop dat je goed geinformeerd wordt,fammiltenburg@hotmail.com
+0,100,553,1,R_2NWGoDme5Uk7wGi,anonymous,NL,"1,2",42,2,3,2,,4,133,4,,,2,6,,4,,,,,,,,,,1,2,"1,2",,4,1,5,3,3,2,,,,,,,2,,,,,,,,4,4,4,8,,
+0,100,961,1,R_2qdBW803JFfxBaH,anonymous,NL,"1,2",8,2,1,2,,2,133,3,,,3,,,3,6,"1,4",,3,2,2,4,4,2,1,2,4,,2,1,1,3,3,2,,,,,,,2,,,,,,,,2,5,6,2,,
+0,100,193,1,R_2QnHIjTvD483KI9,anonymous,EN,"1,2",3,2,1,2,,3,29,3,,,2,"1,5",Early menopause,4,,,,,,,,,,1,2,2,,3,1,2,3,3,2,,,,,,,2,,,,,,,,3,4,5,1,,
+0,100,265,1,R_8YnAdZ9rUhuPSKE,qr,EN,"1,2",14,2,2,2,,4,133,2,,sexual violence prevention and health education,2,"1,4",,3,5,6,,3,1,5,4,2,3,1,2,"1,2,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,5,5,5,8,,
+0,100,27337,1,R_8dFwWgYxGfRpEd3,anonymous,NL,"1,2",21,2,3,1,1,3,133,4,,,2,5,"Ikzelf heb geen problemen ervaren, maar een vriendin had vruchtbaarheidsproblemen ",3,4,3,,3,2,2,3,2,3,1,2,"1,2,6",,2,1,1,3,2,2,,,,,,,2,,,,,,,,3,5,3,"1,2,3",,
+0,100,556,1,R_8CBCXRhbDkOcJGh,anonymous,NL,"1,2",11,2,2,2,,2,133,2,,KCC,2,5,Ben nog niet aan het proberen zwanger te worden ,3,5,7,Werk,"2,3,4",5,2,4,2,3,1,2,4,,2,1,1,2,1,2,,,,,,,2,,,,,,,,2,4,5,2,,
+0,93,520,0,R_2sjKpJfU8DJijs6,anonymous,NL,"1,2",5,2,1,2,,3,133,1,Verloskunde,,3,,,3,6,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,1,2,6,,1,1,2,3,,,,,,
+0,91,254,0,R_8jVvJWyzBwA1Uss,anonymous,NL,"1,2",,2,2,2,,2,133,4,,,2,1,,3,5,"1,2,3",,3,5,5,4,4,4,1,2,4,,2,3,1,1,3,2,,,,,,,2,,,,,,,,,,,,,
+0,26,111,0,R_2qD1BHhdDnQMAaI,anonymous,EN,"1,2",18,1,3,1,1,4,104,2,,Ingeneering,2,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,424,1,R_21hmxqTaMCPjENX,anonymous,EN,"1,2",5,2,2,2,,3,94,1,European Public Health,,2,"1,3",,4,,,,,,,,,,1,2,"3,4",,2,4,2,2,3,2,,,,,,,2,,,,,,,,2,3,3,"1,2",,
+0,100,629,1,R_8QHlqn5XTETQ1ah,anonymous,NL,"1,2",5,2,1,2,,3,133,1,Public Health,,2,"2,4",,3,5,"2,4,6",,3,2,2,3,2,3,1,2,"2,4,6",,2,1,2,2,2,1,2,6,,2,2,3,1,2,4,,1,1,2,3,2,4,4,2,,
+0,100,474,1,R_2QCOWuHi5fpXTUd,anonymous,EN,"1,2",7,2,1,2,,3,133,1,European Public Health,,2,"1,2,3",,3,5,6,,3,2,2,3,1,3,1,2,"2,4,6",,2,1,1,2,2,1,2,6,,1,1,4,2,,,,,,,,2,5,5,"3,4",,
+0,100,235,1,R_2CIAxFhvWhoRPwB,anonymous,EN,"1,2",8,2,2,2,,3,150,1,applied psychology ,,3,,,4,,,,,,,,,,1,2,"2,3,6",,2,1,1,3,2,2,,,,,,,2,,,,,,,,2,4,5,"1,4,7",,nataliaszstudy@gmail.com
+0,100,405,1,R_8UCO2MJx1DOgm2Z,anonymous,EN,"1,2",6,2,2,2,,1,111,1,Public Health,,2,2,,3,6,6,,2,5,2,4,4,4,1,2,"1,6",,2,1,1,1,3,1,2,6,,1,1,5,1,2,6,,1,1,2,3,4,3,5,3,,estkat2014@gmail.com
+0,100,521,1,R_8e95mHGIMyZ5PAP,anonymous,EN,"1,2",3,2,1,2,,3,196,1,Medicine,,2,3,,4,,,,,,,,,,1,2,6,,2,3,2,1,2,2,,,,,,,2,,,,,,,,3,3,5,"3,4",,
+0,100,441,1,R_824UytnCRIilN6a,anonymous,NL,"1,2",5,1,1,2,,1,133,1,bachelor Europese Publieke Gezondheid,,3,,,3,5,"1,2,6",,"2,3",2,3,2,2,3,1,2,"1,2,3,4,6",,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,2,3,"1,4",,sebgerretsen@gmail.com
+0,100,477,1,R_8PKKRfWsqqGVQzV,anonymous,EN,"1,2",4,2,1,2,,1,153,1,Biomedical Sciences,,3,,,3,5,2,,"2,3",1,2,1,3,3,1,2,"2,6",,2,3,2,2,2,1,2,6,,1,3,5,2,,,,,,,,4,3,6,7,,hostiucmaya@yahoo.com
+0,100,297,1,R_2ISnEhGlyC4KuIN,anonymous,NL,"1,2",5,2,2,2,,3,133,1,European Public Health,,2,5,nvt,4,,,,,,,,,,1,2,2,,2,1,1,3,3,2,,,,,,,2,,,,,,,,2,6,3,"1,2,4,7",,k.vangelderen@student.maastrichtuniversity.nl
+0,100,478,1,R_8mk3Rlh2Za7frvf,anonymous,NL,"1,2",5,2,1,2,,1,133,1,Public Health,,3,,,3,5,"2,4,6",,3,2,3,4,2,4,1,2,"2,4",,2,1,1,3,3,2,,,,,,,2,,,,,,,,3,5,4,8,,
+0,100,309,1,R_2Pqjb9F1E9sZSX7,anonymous,EN,"1,2",5,2,1,2,,3,86,3,,,3,,,4,,,,,,,,,,1,2,2,,2,1,5,3,2,2,,,,,,,2,,,,,,,,3,4,3,"2,7",,mantuliame262@gmail.com
+0,28,77,0,R_8NPAgEA94GLNlTr,anonymous,NL,"1,2",3,2,1,2,,1,133,1,Verloskunde ,,2,6,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,48,203,0,R_8fwtXV8AcOEFI3V,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Verloskunde,,2,5,Niks ,3,5,"2,3,4,5,6",,3,2,2,3,2,3,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,63,285,0,R_2E56uNRQbkUT6Y3,anonymous,NL,"1,2",5,2,2,2,,2,133,1,"Verpleegkundige afgerond, nu verloskundige in opleiding",,3,,,3,5,"2,3,6",,3,2,2,3,2,4,1,2,"1,3,6",,2,1,1,3,2,,,,,,,,,,,,,,,,,,,,,
+0,13,77,0,R_8e2FgBaNdwbACPL,anonymous,NL,"1,2",3,2,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,91,787,0,R_2JT6tJyj8APSk7f,anonymous,NL,"1,2",3,2,2,2,,3,133,1,Verloskunde,,3,,,3,5,"4,6",,3,2,2,3,2,3,1,2,"1,2,6",,2,1,1,2,2,2,,,,,,,1,2,7,Weet ik niet. ,1,1,2,3,,,,,,
+0,76,702,0,R_8cdRml31hNY7eXq,anonymous,NL,"1,2",5,2,1,2,,1,133,1,Verloskunde ,,2,3,,3,6,"3,6",,3,2,2,3,2,3,1,2,"3,6",,2,1,5,2,3,1,2,6,,2,2,3,,,,,,,,,,,,,,
+0,48,356,0,R_8IRGTCB9iA7BkHg,anonymous,NL,"1,2",5,2,2,2,,3,133,1,Verloskunde,,2,6,,3,6,6,,3,2,2,3,2,3,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,13,586,0,R_8nyZKxSI6zGsiXv,anonymous,NL,"1,2",3,2,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,346,1,R_8n7bma2Euv7mMwC,anonymous,EN,"1,2",6,2,2,2,,1,72,1,Biomedical sciences and engineering,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,4,1,2,2,2,,,,,,,2,,,,,,,,2,6,3,"1,8","i have no interest in getting pregnant and so havent made any effort to learn about it, anything i learn about it is accidental",jessellison777@gmail.com
+0,100,291,1,R_8YzH70FOnXTeAdG,anonymous,EN,"1,2",4,2,1,2,,1,44,1,Public health,,3,,,4,,,,,,,,,,1,2,"1,2,4,6",,2,4,1,2,3,1,2,1,,1,2,3,1,2,1,,1,1,2,3,3,5,5,"3,4,7",,
+0,91,187,0,R_8QST7y4d0lGcxbj,anonymous,NL,"1,2",3,2,1,2,,1,133,1,Verloskunde,,3,,,4,,,,,,,,,,1,2,"2,6",,2,1,2,1,2,2,,,,,,,2,,,,,,,,,,,,,
+0,48,110,0,R_8MbPjwq08tfHXI5,anonymous,EN,"1,2",3,2,1,2,,2,133,1,verloskunde,,3,,,4,,,,,,,,,,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,1257,1,R_8ik5IdWpyP7YPay,anonymous,EN,"1,2",7,2,2,2,,3,21,1,Public health,,2,"1,3",,3,5,6,,3,2,2,2,1,4,1,2,"2,3,4",,2,1,1,1,1,2,,,,,,,2,,,,,,,,3,3,5,"3,4,7",,
+0,100,275,1,R_8oX77eJZkeyMEFw,anonymous,EN,"1,2",5,2,2,2,,3,195,1,European Public Health,,2,"1,3",,4,,,,,,,,,,1,2,"4,6",,2,1,1,2,2,1,2,6,,1,2,3,2,,,,,,,,3,3,4,"1,2,3,4",,
+0,28,121,0,R_8gBzp5bTNiW155V,anonymous,NL,"1,2",6,2,2,2,,3,133,1,Verloskunde,,3,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,28,112,0,R_8KBY82398CFEepX,anonymous,NL,"1,2",7,2,1,2,,3,133,1,Ik studeer verloskunde en ik ben al verpleegkundige,,3,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,169,1,R_2q7uZjG52KTyjAV,anonymous,EN,"1,2",5,2,2,2,,3,151,3,,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,1,2,2,3,2,,,,,,,2,,,,,,,,2,6,5,4,,emadasilvachagas@gmail.com
+0,100,322,1,R_2Qhc4PMOS545Q6B,anonymous,NL,"1,2",12,2,2,2,,4,133,3,,,3,,,3,5,6,,3,5,5,4,2,4,1,2,"1,6",,2,3,1,3,2,2,,,,,,,2,,,,,,,,4,4,4,1,,Maaike-steenhuis@live.nl
+0,100,257,1,R_8U0kMWFEyDfi4od,anonymous,EN,"1,2",3,2,2,2,,1,29,1,Biomedical sciences,,2,6,,4,,,,,,,,,,1,2,"1,2",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,3,5,"1,3",,
+0,13,167,0,R_2pRGKJdStbTNvCX,anonymous,NL,"1,2",7,2,2,2,,3,133,3,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,727,1,R_2TgrHdUiiXKQiNb,anonymous,NL,"1,2",31,2,3,2,,2,133,2,,Kcc zuyderland,1,5,IVF omdat mijn man gesteriliseerd is en ik 39 was toen we bij elkaar kwamen en een kindje wilde,4,,,,,,,,,,1,1,"3,4,5",,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,3,4,8,Ik heb het traject ervaren en de informatie die ik nodig had verkregen. Al zou ik in die tijd wel beter geïnformeerd  willen zijn over ander opties (evt elders),Janssenpap.79@gmail.com
+0,24,89,0,R_8pKpDG4LGeOTZN8,anonymous,NL,"1,2",8,2,2,1,1,2,133,3,,,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,98,341,0,R_8LZnTLSajgWHxrG,anonymous,EN,"1,2",30,2,3,1,1,4,104,3,,,3,,,3,4,5,,"2,3",2,5,4,4,4,1,2,1,,2,4,5,3,3,2,,,,,,,2,,,,,,,,4,3,3,"1,2,7",,
+0,100,643,1,R_8dROY2il0rQBitS,anonymous,NL,"1,2",9,2,2,2,,3,133,2,,KCC,3,,,3,4,7,Verloskundige ,3,2,2,3,2,3,1,2,2,,2,1,1,2,2,2,,,,,,,2,,,,,,,,2,6,6,2,,
+0,100,1695,1,R_2dAgddnhOSuPyZU,anonymous,NL,"1,2",46,2,1,1,1,2,133,2,,KCC ziekenhuis,3,,,3,5,4,,3,2,5,4,2,4,1,2,"1,2",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,3,3,8,Niet meer van toepassing ,antoinette_64@hotmail.com
+0,100,208,1,R_7yX0JgNnwc0ktIl,anonymous,EN,"1,2",7,2,2,2,,3,76,3,,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,4,1,1,2,2,,,,,,,2,,,,,,,,2,3,2,7,,Schmidlepia@gmail.com
+0,100,210,1,R_2cCbr8CFj37IyFH,anonymous,EN,"1,2",6,2,1,2,,3,72,3,,,2,"1,2",,4,,,,,,,,,,1,2,4,,2,1,1,3,2,2,,,,,,,2,,,,,,,,2,3,5,1,,bouetn@mcmaster.ca
+0,100,429,1,R_2AqUKsqZQXpJ1WV,anonymous,EN,"1,2",4,2,1,2,,3,72,3,,,2,"1,2",,4,,,,,,,,,,1,2,6,,2,1,3,2,2,2,,,,,,,2,,,,,,,,2,3,3,"1,2",,camillegalliot05@gmail.com
+0,100,490,1,R_2HCvcZz8rjnY4t0,anonymous,EN,"1,2",12,2,2,2,,3,197,1,Medicine ,,2,1,,3,5,"4,6",,3,2,2,3,1,1,1,2,"1,4,6",,2,1,5,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,2,5,3,,jasminekraftician@icloud.com
+0,100,265,1,R_2nxBAgs3tKbDvrJ,anonymous,EN,"1,2",5,2,2,2,,3,196,1,Medicine,,3,,,3,5,6,,"2,3",2,2,3,2,3,1,2,"2,3,6",,2,1,1,2,2,2,,,,,,,1,2,6,,1,1,2,3,3,4,4,8,"None of the above, it would not be hard.",johanna.vormoor@gmail.com
+0,100,346,1,R_2MLVDvu93tLozC1,anonymous,EN,"1,2",8,2,2,2,,1,130,1,Medicine,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,3,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,4,5,"1,2,3,4",,triebneralina@gmail.com
+0,26,82,0,R_8cj7PEUzYU4IGrG,anonymous,EN,"1,2",5,1,1,2,,1,133,1,European Public Health,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,63,933,0,R_8fn0VBy4cDbXppD,anonymous,EN,"1,2",6,2,2,2,,1,150,1,Public health ,,3,,,3,5,2,,3,2,2,3,1,3,1,2,2,,2,1,1,2,2,,,,,,,,,,,,,,,,,,,,,
+0,91,199,0,R_8cMkLDeqq8Oxjb3,anonymous,NL,"1,2",5,2,1,2,,3,133,1,European Public Health ,,2,1,,3,5,"3,4,5",,3,5,2,4,2,3,1,2,"2,3,4",,3,1,1,2,2,2,,,,,,,2,,,,,,,,,,,,,
+0,48,335,0,R_2xbzuRcyXWC6TJv,anonymous,EN,"1,2",4,2,1,2,,3,29,1,European Public Health,,2,1,,3,6,"2,6",,3,2,5,3,4,3,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,477,1,R_1ADeJSvAlwUsTbH,anonymous,EN,"1,2",5,2,2,2,,3,76,3,,,3,,,4,,,,,,,,,,1,2,6,,2,1,5,2,3,2,,,,,,,2,,,,,,,,2,5,5,"1,2,3,4,7",,chiarasainz15@gmail.com
+0,13,30,0,R_8KGYlJp2IJvSjJ2,anonymous,EN,"1,2",6,2,2,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,174,1,R_3f3dTDPtgNtxhQ2,anonymous,EN,"1,2",5,2,1,2,,3,196,3,,,2,1,,4,,,,,,,,,,1,2,6,,2,4,2,2,2,2,,,,,,,2,,,,,,,,2,3,3,"1,2",,k.stopyra@icloud.com
+0,100,337,1,R_2dJZqhclJ6mUBQF,anonymous,EN,"1,2",5,2,1,2,,2,92,3,,,3,,,4,,,,,,,,,,1,2,"2,4,6",,2,1,1,3,3,2,,,,,,,2,,,,,,,,3,4,3,"1,2,3,4",,
+0,100,394,1,R_186bnb6PafNRbk5,anonymous,EN,"1,2",6,2,2,2,,2,55,1,Neuroscience ,,3,,,3,5,6,,"3,4",2,1,2,1,3,1,2,6,,2,1,2,2,1,1,2,6,,1,1,2,2,,,,,,,,2,3,5,8,Nothing but this is mainly because i am taught these lessons,
+0,100,136,1,R_6ffQU8d7eWjiDLj,anonymous,EN,"1,2",7,2,1,2,,1,134,1,Medical Devices,,3,,,4,,,,,,,,,,1,2,"1,4",,2,1,5,3,3,2,,,,,,,2,,,,,,,,3,3,3,"3,4",,Sophia.hynds@icloud.com
+0,100,430,1,R_2ohTc1CsJtBjyYF,anonymous,EN,"1,2",5,1,2,2,,3,76,1,Medicine,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"1,2,6",,2,1,1,3,3,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,3,4,"2,4",,
+0,100,202,1,R_796SGJ07oytzSZh,anonymous,EN,"1,2",5,2,1,2,,3,72,3,,,3,,,4,,,,,,,,,,1,2,2,,3,4,1,2,3,2,,,,,,,2,,,,,,,,2,5,3,"1,2,7",,
+0,100,493,1,R_891CjJYb4JeVupj,anonymous,NL,"1,2",12,2,2,2,,4,133,2,,GGZ,3,,,3,5,"3,6",,3,2,2,3,2,3,1,2,"3,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,5,4,4,,floorkoonings@msn.com
+0,13,16,0,R_8dyGCoqtxH4RKOh,anonymous,EN,"1,2",5,1,2,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,389,1,R_2js8HO5XcM0wOwQ,anonymous,EN,"1,2",5,2,2,2,,3,133,1,Biomedical sciences ,,2,1,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,3,1,2,6,,1,2,3,2,,,,,,,,3,3,5,"3,4,5",,
+0,100,790,1,R_8NaETzEe7z7Ya0r,anonymous,EN,"1,2",5,2,1,2,,3,133,1,Biomedical sciences,,3,,,3,5,6,,3,2,2,2,2,1,1,2,"1,2,6",,2,1,1,2,2,1,2,6,,2,2,3,1,2,6,,1,1,2,3,2,4,5,8,I study them during my education ,m.chakkal@student.maastrichtuniversity.nl
+0,100,826,1,R_2YKgujXp6ZxcsfG,anonymous,EN,"1,2",6,2,1,2,,3,176,1,Biomedical Science,,3,,,3,5,6,,3,2,2,2,1,1,1,2,"2,6",,2,1,1,2,2,1,2,6,,2,2,3,1,2,6,,1,1,2,3,3,4,5,8,I studied these technologies as part of my study,h.biyanwela@student.maastrichtuniversity.nl 
+0,100,260,1,R_2Rp0Qn9DoIDqdvX,anonymous,EN,"1,2",6,2,1,2,,3,190,1,Biomedical Sciences,,2,"3,4",,3,5,6,,3,2,3,3,4,3,1,2,4,,2,2,1,1,2,2,,,,,,,2,,,,,,,,6,4,6,"1,5",,i.isk@student.maastrichtuniversity.nl
+0,100,529,1,R_80T6wi6n09p5bcu,anonymous,EN,"1,2",6,2,1,2,,3,133,1,Biomedical Sciences,,2,"1,3",,3,5,"4,6",,3,2,2,4,4,4,1,2,"1,2,4,6",,2,4,5,3,3,1,2,6,,1,3,3,2,,,,,,,,3,4,5,4,,mika.lagerweij@student.maastrichtuniversity.nl
+0,100,408,1,R_2r2fCvidCpYXGYP,anonymous,NL,"1,2",5,2,1,2,,3,133,1,Biomedische wetenschappen ,,3,,,3,5,6,,3,2,5,3,2,3,1,2,"1,6",,2,1,1,2,1,1,2,6,,1,2,3,2,,,,,,,,3,5,5,"1,2,4,6,7",,Ambernijsen@outlook.com
+0,100,199,1,R_2tlttcta4qYyP9D,anonymous,EN,"1,2",5,1,1,2,,1,48,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,3,5,"1,7",,robin.illy@icloud.com
+0,100,417,1,R_2AzZYoSnbJBJG1z,anonymous,EN,"1,2",21,2,3,1,1,4,89,1,Biomedical engineering,,1,"1,2,3",,3,4,"3,4,5",,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,1,2,1,2,,,,,,,2,,,,,,,,2,6,4,7,,febriyani.damanik@gmail.com
+0,100,287,1,R_2o9BYPD3uCwtsMF,anonymous,NL,"1,2",29,2,3,1,1,1,29,3,,,2,"1,2",,3,5,4,,"1,2,3",3,2,4,2,3,1,2,4,,2,4,5,2,3,2,,,,,,,2,,,,,,,,2,4,4,4,,Careghi.diana@gmail.com
+0,100,652,1,R_2DdzXYm2MQ8KFFh,anonymous,NL,"1,2",23,2,3,1,1,3,29,2,,IT-afdeling in een ziekenhuis,1,"1,2,5",EUG,3,4,"3,5",,3,2,2,4,2,3,1,1,"3,5",,2,1,1,2,2,2,,,,,,,1,2,3,,1,1,2,3,4,2,2,8,"De (ethische) gevolgen van wat ik met de resultaten zou doen, en ben ik in staat om echt goed te begrijpen wat de cons en pros zijn",emanuella29@gmail.com
+0,100,200,1,R_2jU1xNPDocAIGl1,anonymous,EN,"1,2",3,1,2,2,,3,149,3,,,2,"1,2,3",,4,,,,,,,,,,1,2,"2,6",,3,4,2,3,3,2,,,,,,,2,,,,,,,,2,5,3,"2,7",,lukebaldonado0412@gmail.com
+0,100,7136,1,R_8hVS5UYWydezu5X,anonymous,NL,"1,2",4,2,1,2,,3,133,1,biomedische wetenschappen,,2,6,,3,6,"1,3,4,6",,3,2,2,3,1,3,1,2,"1,2,4,6",,2,1,5,2,3,1,2,6,,1,2,3,1,2,1,,1,1,2,3,4,2,5,6,,evadewaide24@gmail.com
+0,100,608,1,R_2iXoJs6P1IxlfjW,anonymous,EN,"1,2",11,1,2,2,,4,137,3,,,3,,,3,5,"1,3",,3,3,3,3,2,3,1,2,"1,2,3,4,6",,2,1,5,2,2,2,,,,,,,1,2,2,,1,1,2,4,2,5,6,8,not ready to have a child,barn-wasp-cricket@duck.com
+0,100,537,1,R_85YDOwzGYjx0eUT,anonymous,EN,"1,2",15,2,2,2,,4,156,3,,,3,,,4,,,,,,,,,,1,2,"1,2,3,4,6",,2,1,1,2,2,1,2,4,,1,1,3,2,,,,,,,,3,6,5,"1,2,3,4,5,6",,jonelle.irish@gmail.com
+0,100,386,1,R_8bPLeVk7MWhl3Vk,anonymous,NL,"1,2",4,2,2,2,,3,29,1,GGZ,,3,,,3,5,6,,"2,3",2,5,4,1,3,1,2,6,,2,3,1,2,2,2,,,,,,,2,,,,,,,,2,5,5,8,"Ik denk nu nog niet aan kinderen dus ik ben er ook niet mee bezig. Als ik ooit zwanger zou worden zou ik graag boeken lezen, artsen/artikelen raadplegen,... ",Leila.bertolazzi28@gmail.com
+0,100,379,1,R_8Qn5xfvwNZJqqqZ,qr,EN,"1,2",5,2,2,2,,1,195,1,psychology,,2,"2,4",,3,5,4,,5,5,2,3,1,4,1,2,"3,4",,2,1,1,2,2,2,,,,,,,1,3,4,,1,1,2,3,2,3,6,4,,marie.kirby@icloud.com
+0,100,554,1,R_8FajZ3A7gBmuVI5,qr,EN,"1,2",6,2,2,2,,1,172,3,,,3,,,4,,,,,,,,,,1,2,"1,2",,2,1,1,2,3,2,,,,,,,2,,,,,,,,3,4,5,4,,miaburgener123@gmail.com
+0,48,158,0,R_8UVK8jUkAWAfNGp,anonymous,EN,"1,2",6,2,2,2,,3,196,4,,,3,,,3,5,6,,3,2,2,4,4,4,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,13,25,0,R_8OUzEo8xqTyMX0c,anonymous,NL,"1,2",5,2,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,28,92,0,R_2YzFGlJT4ajPCVL,anonymous,EN,"1,2",13,2,2,1,1,1,94,3,,,2,4,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,480,1,R_8mCCQp6YQYRfTTb,anonymous,EN,"1,2",16,2,3,2,,3,90,3,,,3,,,3,5,"2,3,4",,3,2,2,3,2,1,1,2,"2,3,4",,2,1,2,2,2,1,2,2,,1,2,3,1,2,2,,1,1,2,3,2,6,5,3,,
+0,100,833,1,R_2eOUSxSUA6mgS5C,anonymous,NL,"1,2",23,2,3,1,1,4,133,2,,Genetica,2,"1,3,4",,3,4,"2,3,4,5,6",,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,2,6,8,Niet lastig,
+0,100,559,1,R_2fl6Kmptn0lh3mF,anonymous,NL,"1,2",16,2,3,1,1,3,133,3,,,1,5,1 miskraam,3,4,"3,4",,3,2,2,3,2,3,1,2,"2,4",,1,1,1,2,2,2,,,,,,,2,,,,,,,,2,4,6,8,Niks,Murielvandenberg@hotmail.com
+0,100,553,1,R_2s5cLsVvs9FX3hY,anonymous,EN,"1,2",28,1,3,1,1,4,190,2,,cardiac and vascular surgery,2,"1,2,3,4",,3,5,2,,3,2,2,3,2,3,1,2,6,,2,4,5,2,2,2,,,,,,,2,,,,,,,,3,3,6,1,,drmuhammedb@gmail.com
+0,100,1433,1,R_85SkU34cPqllNDP,anonymous,EN,"1,2",19,2,1,2,,4,90,1,Reproductive medicine ,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"3,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,3,6,8,"I’m familiar with these technologies, but the main challenge is that information is often communicated in overly technical language and access to specialized counseling can be limited.",Spirmoradi23@ku.edu.tr
+0,100,759,1,R_2YDQgP2QHyb10U0,anonymous,EN,"1,2",6,1,2,2,,3,127,1,Biology,,3,,,3,5,"2,6",,3,2,5,4,2,3,1,2,"1,2,6",,2,1,5,2,2,2,,,,,,,1,2,6,,1,1,2,3,2,4,4,"1,2,3,4",,omar.elattal2004@gmail.com
+0,100,651,1,R_22PC13i2igq6r1C,anonymous,NL,"1,2",53,1,3,1,1,2,133,3,,,2,"1,2",,3,5,4,,3,1,2,2,2,1,1,2,4,,3,1,1,2,2,2,,,,,,,2,,,,,,,,2,5,5,2,,p.vandenb@home.nl
+0,100,836,1,R_8iLhweUeqaGQ8Kd,anonymous,EN,"1,2",17,2,1,2,,4,90,2,,Pharmacist,2,"1,3",,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,3,6,4,,Atipharmaja@gmail.com 
+0,100,1304,1,R_27lRIs7dCQXimLT,anonymous,EN,"1,2",47,2,1,1,1,4,90,1, Midwifery ,,2,"2,4",,3,5,"3,6",,"3,4",3,2,3,3,4,1,2,6,,2,1,1,2,2,2,,,,,,,2,,,,,,,,2,3,6,1,,mojde.naghdi@gmail.com
+0,100,1200,1,R_8cLJ39BDhWVBZjr,anonymous,NL,"1,2",52,2,3,1,1,2,133,1,Verpleegkundige,,2,6,,3,5,4,,3,2,2,3,2,1,1,2,6,,3,1,1,2,2,2,,,,,,,1,2,7,Wel eens over gelezen ,4,5,4,4,3,2,6,3,,Inekebarten@home.nl
+0,100,590,1,R_2gFsJ1nxTO0mMFc,qr,EN,"1,2",19,2,1,2,,4,133,4,,,1,5,"Hereditary genetic defect which results in higher chance in pregnancy loss, trouble conceiving and/or child with down syndrome",3,4,3,,3,2,2,4,2,1,1,2,4,,2,1,5,2,3,1,2,3,,1,2,3,2,,,,,,,,2,6,5,8,None,
+0,100,702,1,R_8bh74dyiIBvgmml,anonymous,EN,"1,2",6,1,1,2,,3,78,2,,Clinical Genetics,2,"1,2,3",,3,5,6,,"2,3",2,2,3,2,3,1,2,"3,6",,2,1,1,2,3,1,2,6,,2,2,3,1,2,6,,1,1,2,3,3,5,5,4,,gsakis08@gmail.com
+0,100,410,1,R_2UKTmm677oO398R,anonymous,NL,"1,2",6,2,1,2,,3,29,1,Geneeskunde ,,2,5,Geen problemen (is geen optie),3,5,6,,3,2,3,3,2,3,1,2,"4,6",,2,1,1,2,2,1,2,6,,1,2,3,2,,,,,,,,2,3,3,"1,7",,s.chardavoine@student.maastrichtuniversity.nl
+0,100,323,1,R_88LpBpoSuYtGyY1,anonymous,EN,"1,2",6,1,2,2,,4,78,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,1,2,4,,4,5,4,4,3,3,3,7,,alexmouxa@icloud.com
+0,100,239,1,R_8dSigg4P3rY14vP,anonymous,EN,"1,2",8,2,2,2,,3,133,1,Neuroscience,,3,,,4,,,,,,,,,,1,2,"1,2",,2,3,2,1,2,2,,,,,,,2,,,,,,,,3,2,3,"1,2,7",,mohr879@gmail.com
+0,100,558,1,R_422RucWMrBpR9oe,anonymous,EN,"1,2",15,2,1,2,,4,88,1,Yes. I'm a junior embryologist ,,2,3,,3,5,3,,2,4,1,3,3,4,1,2,3,,2,1,1,2,3,1,2,3,,1,2,3,2,,,,,,,,2,3,5,2,,sandhrag056@gmail.com
+0,100,715,1,R_8QFtE7nNj7OYkv3,anonymous,EN,"1,2",13,2,4,2,,4,48,2,,healthcare,3,,,3,5,"3,6",,3,2,2,4,2,3,1,2,"3,4,6",,2,1,1,2,2,1,2,3,,1,2,3,1,2,6,,1,1,2,3,4,3,4,"2,3,4",,
+0,100,129,1,R_29XzeRIAYTIGzD3,anonymous,EN,"1,2",6,2,1,2,,3,76,3,,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,4,1,2,2,2,,,,,,,2,,,,,,,,2,5,4,"1,2,3",,
+0,100,290,1,R_2OIxndGraOJUGYP,qr,EN,"1,2",17,2,2,1,1,3,29,3,,,1,"1,3",,4,,,,,,,,,,1,2,"4,6",,3,3,2,2,2,2,,,,,,,2,,,,,,,,3,4,5,7,,Sarhia_bosange@hotmail.com
+0,100,624,1,R_2Bm1qR0CWSinivF,qr,EN,"1,2",7,2,2,2,,1,29,1,Sage femme,,2,"1,2,3",,3,6,6,,3,2,2,3,2,3,1,2,"1,2,3,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,3,6,"1,7",,meledite9@gmail.com
+0,100,648,1,R_8ESUIvzynJ8dzv6,anonymous,EN,"1,2",23,1,1,2,,3,76,3,,,1,1,,4,,,,,,,,,,1,2,2,,2,3,2,2,2,2,,,,,,,2,,,,,,,,2,5,4,1,,
+0,100,291,1,R_2IHBsSybO7reRKV,anonymous,EN,"1,2",4,2,1,2,,3,133,1,Biomedical Sciences,,2,2,,4,,,,,,,,,,1,2,1,,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,3,5,7,,reezah2005@gmail.com
+0,100,432,1,R_2qngfczdXPo9V6x,anonymous,EN,"1,2",18,2,2,2,,4,154,2,,Medical research ,2,"1,3,4",,3,5,"4,6",,"2,3",5,3,1,2,3,1,2,"1,2,3,4,6",,2,1,1,2,2,1,2,"3,4,6",,1,2,3,2,,,,,,,,2,5,6,"1,3,4,7",,Sasakanina@gmail.com
+0,100,303,1,R_2EcgmAYysUj1y9b,anonymous,EN,"1,2",37,2,3,1,1,4,88,3,,,3,,,4,,,,,,,,,,1,2,2,,3,1,2,2,1,2,,,,,,,2,,,,,,,,3,4,5,1,,Vidyaprithviraju@gmail.com
+0,100,327,1,R_87MPWtcn0QuHwzf,anonymous,EN,"1,2",6,2,2,2,,3,153,1,medicine,,2,"1,4",,3,5,6,,3,2,2,3,2,3,1,2,"4,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,4,3,1,,dara.nitu@gmail.com
+0,100,313,1,R_8IVMj6ACjkkR2FI,anonymous,EN,"1,2",5,2,1,2,,1,133,1,Medicine,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"1,5",,2,4,2,2,2,1,2,6,,1,2,3,1,2,5,,1,1,2,3,4,3,5,"3,6",,
+0,100,488,1,R_8eyvyk9hVZ4RoDS,anonymous,EN,"1,2",5,2,1,2,,1,150,1,medicine,,3,,,3,5,6,,3,2,2,3,1,3,1,2,"1,2,6",,2,1,1,2,1,2,,,,,,,2,,,,,,,,2,5,6,7,,lucyjka.matuszak@gmail.com
+0,100,424,1,R_89fPs3Gf9CSU8zi,anonymous,NL,"1,2",35,2,2,2,,4,133,3,,,2,1,,4,,,,,,,,,,1,2,"2,4",,2,1,2,2,2,2,,,,,,,1,2,4,,1,1,2,3,4,3,4,2,,wendy@creativebehaviour.nl
+0,100,711,1,R_8DqOt9Gko5WmxWX,anonymous,EN,"1,2",28,2,3,1,1,4,88,3,,,1,1,,3,4,"2,3,6",,3,2,2,3,2,3,1,1,"3,5",,2,1,1,2,2,1,2,"2,3",,1,2,3,1,2,"2,3",,1,5,2,3,3,5,5,2,,asha.b3110@gmail.com
+0,100,267,1,R_8kkyEpwZVAH1aTL,anonymous,EN,"1,2",38,2,3,2,,3,133,3,,,2,"1,3",,4,,,,,,,,,,1,2,"1,2,3,4",,3,4,1,2,3,2,,,,,,,2,,,,,,,,3,3,4,"2,7",,pauladekeijzer@mac.com
+0,100,1310,1,R_8EXVtOT6x8LyAA5,anonymous,EN,"1,2",34,1,3,1,1,4,88,3,,,1,"1,3,5",IVF ICSI,3,4,"3,5",,3,2,2,3,2,4,1,1,"3,5",,2,1,1,2,2,1,1,3,,1,2,3,2,,,,,,,,2,2,2,"1,2,3",,predeepks@hotmail.com
+0,100,969,1,R_2PFyHfeNKUcABcw,anonymous,EN,"1,2",37,1,3,1,1,3,88,3,,,2,"1,3,4",,3,5,"1,2,3,4",,"2,4",2,5,4,4,1,1,2,"1,2,3,4",,2,1,2,3,3,2,,,,,,,2,,,,,,,,3,5,4,"2,3",,bkjayaprakash@gmail.com
+0,100,293,1,R_2n5Q0ta9XMjxOP7,anonymous,EN,"1,2",5,2,2,2,,1,76,1,medicine ,,3,,,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,3,2,,,,,,,2,,,,,,,,3,3,5,2,,fay.hoefer22@gmx.de
+0,100,603,1,R_8dHpShc1tmMa4wh,anonymous,EN,"1,2",5,2,1,2,,3,133,1,Medicine,,3,,,3,5,"3,6",,3,2,2,3,1,3,1,2,"1,2,3,6",,2,1,1,2,2,1,2,"3,6",,1,2,3,2,,,,,,,,2,5,3,4,,daradeoluba@gmail.com
+0,100,280,1,R_2Rk0ev4IDRYBUBO,anonymous,NL,"1,2",9,2,2,2,,4,133,1,Gezondheidswetenschappen (BSc) en nu Msc occupational health,,3,,,3,5,"6,7",Tijdens mijn propedeuse jaar verloskunde ,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,2,,,,,,,2,,,,,,,,2,5,3,"1,4",,Robingillet@outlook.com
+0,100,418,1,R_2BVml5OQnVvHaEb,anonymous,EN,"1,2",8,2,1,2,,4,133,1,Geneeskunde,,2,"1,3",,3,5,6,,3,2,2,3,2,3,1,2,6,,2,1,2,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,2,3,4,1,,n.lalwani@student.maastrichtuniversity.nl
+0,100,291,1,R_2azAzALMBRvKdXX,anonymous,EN,"1,2",6,1,1,2,,3,133,1,Medicine,,3,,,4,,,,,,,,,,1,2,6,,2,1,2,2,3,1,2,6,,1,2,3,2,,,,,,,,2,5,6,8,None,
+0,100,9061,1,R_2FLKAAdTmDFa40x,anonymous,NL,"1,2",6,2,2,2,,3,134,1,geneeskunde,,3,,,3,5,6,,3,2,5,3,2,3,1,2,"2,4,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,2,3,2,,irismvanbaardwijk@gmail.com
+0,100,250,1,R_3YJsDTyN72nQnty,anonymous,EN,"1,2",37,2,3,1,1,3,88,3,,,3,,,4,,,,,,,,,,1,2,4,,3,1,2,1,2,2,,,,,,,2,,,,,,,,2,2,3,"1,2,4,7",,
+0,100,555,1,R_2fHxKm1xW5fLRWo,anonymous,EN,"1,2",39,1,3,1,1,4,88,3,,,2,1,,4,,,,,,,,,,1,2,"1,2",,2,1,1,2,2,1,2,2,,1,3,5,2,,,,,,,,2,3,5,3,,Anilhangal@gmail.com
+0,100,405,1,R_2hCHDMvCS4suaQ1,anonymous,EN,"1,2",34,2,3,1,1,4,88,3,,,4,,,4,,,,,,,,,,1,2,"1,4,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,4,5,3,,seemagiliyaru@gmail.com
+0,100,499,1,R_8R1Rhtw1Xmuyn4Z,anonymous,EN,"1,2",24,2,3,1,1,4,133,3,,,2,1,,3,4,5,,3,2,2,4,2,3,1,2,4,,3,1,1,3,2,1,2,7,Chat gpt,1,2,5,2,,,,,,,,3,4,4,"3,4",,
+0,100,23539,1,R_2qtiefbvbTjhmtH,anonymous,EN,"1,2",41,1,3,1,1,4,88,3,,,3,,,4,,,,,,,,,,1,2,1,,2,4,1,3,3,2,,,,,,,2,,,,,,,,3,2,4,7,,
+0,100,481,1,R_2fkwOfbPQJOH7vU,anonymous,EN,"1,2",37,1,3,1,1,3,88,3,,,3,,,4,,,,,,,,,,1,2,"2,3,4",,2,1,3,3,2,2,,,,,,,2,,,,,,,,3,3,3,2,,
+0,100,421,1,R_8BtgmGM5rusZF2e,anonymous,NL,"1,2",30,2,3,1,1,2,133,2,,Gehandicaptenzorg ,1,"1,2,4",,3,4,3,,3,2,2,3,2,3,1,1,"1,2,3,5",,2,1,1,2,2,1,2,2,,1,2,3,1,1,"3,4,5",,1,1,2,3,2,5,6,8,Niet van toepassing ,
+0,100,293,1,R_2IQtCinGVFYDvfz,anonymous,EN,"1,2",32,2,3,1,1,4,88,3,,,1,1,,4,,,,,,,,,,1,2,2,,2,1,2,3,2,2,,,,,,,2,,,,,,,,2,6,3,"1,2,3,7",,somshekar.shilpa@gmail.com
+0,100,246,1,R_8MWwHi5jEyoI4BH,anonymous,EN,"1,2",36,1,3,1,1,3,88,3,,,2,"1,2",,4,,,,,,,,,,1,2,"1,2,3,4",,2,1,3,2,2,2,,,,,,,2,,,,,,,,3,3,4,2,,ganeshkota@gmail.com
+0,100,392,1,R_8rftquD3AUGzQRX,anonymous,EN,"1,2",8,2,1,2,,3,133,1,Biomedical Sciences,,2,"1,3",,3,5,6,,3,2,1,3,2,3,1,2,"2,6",,2,1,5,2,3,1,2,6,,1,2,3,2,,,,,,,,3,2,5,4,,
+0,100,648,1,R_9CzUaU1HATo0q4h,anonymous,EN,"1,2",37,2,3,1,1,4,88,3,,,2,"1,3",,4,,,,,,,,,,1,2,"1,2,3,4",,2,1,1,2,2,2,,,,,,,2,,,,,,,,2,5,5,7,,tngeetha@gmail.com
+0,100,561,1,R_47Ut7iQ2391FXcV,anonymous,EN,"1,2",38,2,3,1,1,4,88,2,,IT,2,4,,4,,,,,,,,,,1,2,1,,2,1,2,2,3,2,,,,,,,2,,,,,,,,4,3,4,8,"Had not heard about some of the techniques before, hence do not have much idea.",
+0,100,1010,1,R_97gaNVmS9c2CrqF,anonymous,EN,"1,2",37,2,3,1,3,4,88,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,3,3,7,,revsan@rediffmail.com
+0,100,446,1,R_9jyL0bFvAr80l6F,anonymous,EN,"1,2",33,2,3,1,1,4,88,3,,,2,2,,4,,,,,,,,,,1,2,"1,2,4",,2,4,5,3,3,2,,,,,,,2,,,,,,,,3,3,5,6,,kalyani.prashanth@gmail.com
+0,100,292,1,R_4gLfJHhclozlmle,anonymous,EN,"1,2",41,1,3,1,1,4,88,1,Elderly care,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,4,4,1,,
+0,100,427,1,R_8ffTPQ0gjF77GJV,anonymous,EN,"1,2",36,2,3,1,1,4,88,2,,Lactation ,2,"1,2,3,4",,4,,,,,,,,,,1,2,4,,2,1,5,2,3,2,,,,,,,1,2,4,,1,1,2,3,2,6,4,"1,2",,Shyamala@gmail.com
+0,100,589,1,R_4x8kiBfHbvU20YV,anonymous,EN,"1,2",37,2,3,1,1,4,88,3,,,2,5,IVF,4,,,,,,,,,,1,2,"2,4",,2,4,2,2,2,2,,,,,,,2,,,,,,,,5,2,5,6,,ishasripriya@gmail.com
+0,100,129,1,R_4FWjTbn7WHWCDV4,anonymous,EN,"1,2",36,2,3,1,1,4,88,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,3,3,1,,
+0,100,260,1,R_4qkowXvV3HJGwXi,anonymous,EN,"1,2",36,2,3,1,1,3,88,3,,,2,"1,4",,4,,,,,,,,,,1,2,4,,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,4,2,,
+0,100,615,1,R_2p8VBwxtEt6NJIv,anonymous,EN,"1,2",19,1,3,1,1,4,196,1,Reproduction,,2,1,,3,4,6,,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,1,2,6,,1,2,3,2,,,,,,,,3,5,6,4,,
+0,100,1137,1,R_44HOuIOLoyMPxfI,anonymous,EN,"1,2",38,2,3,1,1,3,88,3,,,3,,,4,,,,,,,,,,1,2,4,,3,1,2,3,3,2,,,,,,,2,,,,,,,,3,3,3,7,,
+0,100,363,1,R_2PoIJoVRZKnhPLt,anonymous,EN,"1,2",37,2,3,1,1,3,88,3,,,1,"1,2,5",Thyroid,4,,,,,,,,,,1,2,"2,3,4",,2,4,1,1,2,2,,,,,,,2,,,,,,,,2,4,3,"1,3",,Veenakempraju@gmail.com
+0,100,235,1,R_8CDuNqtNHfEbghb,anonymous,EN,"1,2",5,2,1,2,,3,133,1,Biomedical Science,,3,,,3,5,"4,6",,3,2,2,3,1,3,1,2,6,,2,1,1,2,2,1,2,6,,1,2,3,2,,,,,,,,2,2,5,8,None,Carolijn.Stevens@student.maastrichtuniversity.nl
+0,100,494,1,R_8QMiSBRUhdlBFMv,anonymous,NL,"1,2",5,2,1,2,,3,133,1,Biomedische Wetenschappen ,,3,,,3,5,"2,6",,3,2,2,3,2,3,1,2,"1,2,4,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,1,,2,5,2,3,2,3,5,"1,3,4",,Lisannevdvorst@gmail.com
+0,100,1012,1,R_2GxjeFNB6sbR7J4,anonymous,EN,"1,2",4,2,2,2,,3,154,1,Biomedical Sciences,,2,"1,2,5",Using IUD contraception,3,5,"3,6",,3,2,2,3,3,3,1,2,"2,3,6",,2,1,1,2,2,1,2,"3,6",,1,2,3,1,2,6,,1,1,2,3,4,3,3,"4,5,8","When reading many published articles during educational program and many of them were low qualities that may cause inaccuracies in results, it becomes difficult to trust the fonclusions of the whole research and apply the technologies to your body",t.ageeva@student.maastrichtuniversity.nl
+0,100,494,1,R_8dydnxLv44yV4oJ,anonymous,NL,"1,2",3,2,2,2,,3,133,1,Biomedical Sciences,,2,5,Enkele miskraam,3,5,6,,3,2,2,3,2,3,1,2,"4,6",,2,1,5,2,2,1,2,6,,1,2,3,2,,,,,,,,4,3,5,4,,j.vaasen@student.maastrichtuniversity.nl
+0,100,423,1,R_2Vr4qTsrUrB1dJf,anonymous,EN,"1,2",5,2,1,2,,1,93,1,Biomedical sciences ,,2,"1,3,4",,3,5,6,,3,2,3,3,2,3,1,2,"1,2,4,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,"4,6",,1,1,2,3,3,3,6,"1,2,3,4",,noam.rosenan@gmail.com
+0,100,759,1,R_888oQPv1foGMO5P,anonymous,NL,"1,2",4,2,2,2,,3,133,1,Biomedical Sciences ,,3,,,3,5,6,,3,2,2,3,2,3,1,2,"2,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,2,,1,1,2,3,3,2,4,1,,evavandeleensel@gmail.com
+0,100,444,1,R_3t3TWEUka2Mjk69,anonymous,EN,"1,2",36,2,3,1,1,4,197,3,,,2,"1,3,4",,3,5,2,,3,2,2,3,4,3,1,1,2,,2,1,1,2,2,1,2,2,,1,3,3,2,,,,,,,,3,4,5,4,,
+0,100,388,1,R_8kRc6k7SgzTjWxP,qr,EN,"1,2",5,1,2,2,,3,152,3,,,3,,,4,,,,,,,,,,1,2,6,,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,3,5,3,,Kennedyf531@gmail.com
+0,100,366,1,R_9qtb6mYtjXSRZJv,anonymous,EN,"1,2",37,2,3,1,1,4,88,2,,Teaching ,2,3,,4,,,,,,,,,,1,2,1,,3,1,2,1,2,2,,,,,,,2,,,,,,,,2,3,3,2,,umabskr@pondiuni.ac.in
+0,100,662,1,R_2BtHmDuNH5NOONz,anonymous,EN,"1,2",12,2,2,2,,4,175,2,,PhD researcher in biomedicine (inflammation in ovarian ageing),2,"1,4",,3,5,"2,3,6",,3,2,2,3,2,3,1,2,"2,3,6",,2,1,1,2,2,1,2,6,,1,1,2,1,2,6,,1,1,2,3,3,3,5,"3,4",,ines.muelazarzuela@alum.uca.es
+0,100,204,1,R_9xz4hh0d0jyYvIi,anonymous,EN,"1,2",6,2,1,2,,3,155,1,Medicine,,3,,,3,5,6,,"2,3",1,2,3,2,3,1,2,6,,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,2,1,,L.gikic@student.maastrichtuniversity.nl
+0,100,89927,1,R_9fcp8hR0vJt5RvS,anonymous,EN,"1,2",11,1,1,2,,4,88,3,,,2,"1,3",,4,,,,,,,,,,1,2,"1,4",,2,1,5,2,2,2,,,,,,,2,,,,,,,,3,3,3,"3,4",,mehulvbhaskar@gmail.com
+0,100,109262,1,R_4oXmlpXxlIYoYXn,anonymous,EN,"1,2",37,2,3,1,1,3,88,1,,,3,,,3,5,3,,3,2,3,4,2,1,1,2,3,,2,3,3,2,2,2,,,,,,,2,,,,,,,,3,5,5,7,,nirmalavinay00@gmail.com
+0,100,396,1,R_8AXTJ8lk793YimI,anonymous,EN,"1,2",31,2,3,1,1,3,88,3,,,3,,,3,5,2,,3,5,5,4,4,4,1,2,3,,2,1,5,3,3,2,,,,,,,2,,,,,,,,2,2,4,7,,
+0,100,152,1,R_1O99JQ0G8Sew3L3,anonymous,EN,"1,2",35,1,3,1,1,4,88,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,4,4,"1,3",,
+0,100,221,1,R_3j7gEuJMt0z5Q03,anonymous,EN,"1,2",34,2,3,1,1,3,88,3,,,3,,,4,,,,,,,,,,1,2,4,,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,5,1,,Vjchithraa@yahoo.com
+0,96,252,0,R_8WTQheKTxvK9Vd4,anonymous,EN,"1,2",37,2,3,1,1,4,175,3,,,2,"1,2,4",,4,,,,,,,,,,1,2,"1,4",,2,1,2,3,2,2,,,,,,,2,,,,,,,,3,2,2,"1,2",,
+0,76,267,0,R_8zU63MzRoJWlO3T,anonymous,NL,"1,2",22,2,3,1,1,4,133,2,,Longziekten/immunologie,2,"1,2",,3,5,"2,3,4",,3,2,2,3,2,3,1,2,"3,4,6",,2,1,1,2,2,1,2,6,,1,3,3,,,,,,,,,,,,,,
+0,100,228,1,R_8tL29rA2S4VInZY,anonymous,EN,"1,2",5,2,4,2,,3,150,1,human medicine ,,2,2,,4,,,,,,,,,,1,2,"2,3,6",,2,1,1,2,2,1,2,"3,6",,3,1,1,2,,,,,,,,3,4,3,"3,4",,tecza.33@onet.pl
+0,100,381,1,R_83kWA9ee5szmZf3,anonymous,NL,"1,2",29,2,2,1,1,4,133,2,,Medisch onderwijs ,2,2,,3,4,"2,3,4,5,7",Tijdens mijn werk,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,1,2,2,1,2,"3,7",Tijdens mijn werk,1,2,3,1,2,"3,6,7",Tijdens mijn werk,1,1,2,3,3,3,4,1,,
+0,100,3963,1,R_8cTjvDbGK6fss3N,qr,EN,"1,2",7,2,3,2,,3,133,1,biomedical science ,,2,"1,2,3,4",,3,5,6,,3,2,2,3,2,3,1,2,"3,4,6",,2,1,5,2,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,3,3,5,4,,
+0,100,296,1,R_2dKd0PxLRA8iccJ,anonymous,EN,"1,2",6,2,1,2,,3,29,1,Medicine ,,3,,,3,5,6,,3,2,2,4,2,4,1,2,2,,2,1,2,2,3,2,,,,,,,1,2,6,,1,1,2,3,4,3,5,"1,7",,
+0,100,744,1,R_2r3pgKjoDc48Drw,anonymous,EN,"1,2",36,2,3,1,1,4,94,3,,,1,5,Because of my age. I was more than 40 years old when I tried to had my third child ,3,5,3,,3,2,3,3,2,3,1,2,2,,2,1,2,2,3,1,2,2,,4,3,3,2,,,,,,,,2,5,5,7,,
+0,100,728,1,R_6o6ktxEy5SZL6Uh,anonymous,EN,"1,2",36,2,3,1,1,4,137,3,,,2,"1,2,3,4",,4,,,,,,,,,,1,2,"1,2,3,4,6",,3,1,2,1,3,2,,,,,,,2,,,,,,,,2,3,3,"1,2,3",,Jcemeghara@gmail.com
+0,100,202,1,R_2rxswdUk1BwslqN,qr,EN,"1,2",8,2,2,2,,4,55,1,Psychology ,,3,,,4,,,,,,,,,,1,2,"1,2",,2,1,2,1,3,2,,,,,,,2,,,,,,,,4,3,3,"1,2,4",,dilara77konti@gmail.com
+0,100,384,1,R_8EXLmGmoOm0VKpY,anonymous,EN,"1,2",27,2,3,1,1,4,150,3,,,2,"1,2",,4,,,,,,,,,,1,2,"1,2,4,6",,2,1,1,1,2,2,,,,,,,2,,,,,,,,2,4,5,2,,Jdudzic@gmail.com
+0,100,842,1,R_2pYygVZde3rNVbv,anonymous,EN,"1,2",37,1,3,1,1,3,94,3,,,2,1,,4,,,,,,,,,,1,2,"1,2",,2,1,1,2,2,1,2,2,,1,2,5,2,,,,,,,,2,6,3,2,,Lino.dirubbo@Gmail.com
+0,100,403,1,R_8gTGdVZmiW4gk8B,anonymous,NL,"1,2",16,2,3,2,,4,133,2,,Psychologie/GGZ,3,,,3,6,"2,4",,2,2,2,3,2,2,1,2,"1,2",,2,1,1,2,2,2,,,,,,,1,2,"1,2",,1,1,2,3,3,4,5,"1,3,7",,Lynngerads@gmail.com
+0,100,489,1,R_1908HlNGf3mrvOe,anonymous,EN,"1,2",7,2,1,2,,3,44,3,,,3,,,4,,,,,,,,,,1,2,"2,4",,2,4,5,2,3,2,,,,,,,1,2,"2,4",,1,1,2,3,4,3,3,"1,2",,chenm15208@gmail.com
+0,100,110,1,R_1fdaCn2BJqodgMu,anonymous,EN,"1,2",6,2,2,2,,1,44,3,,,2,2,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,3,3,2,,
+0,100,397,1,R_1Q0F39CCVfbtwpa,anonymous,EN,"1,2",10,2,1,2,,3,44,1,Life Sciences,,2,3,,4,,,,,,,,,,1,2,6,,2,4,2,2,3,1,2,6,,1,2,5,1,2,6,,1,1,2,3,2,6,6,"1,3,4,5",,Bishoc9@mcmaster.ca
+0,100,280,1,R_81Tm1cN3c44kDuh,anonymous,EN,"1,2",7,2,1,2,,3,104,1,Biomedical Sciences,,3,,,4,,,,,,,,,,1,2,"1,6",,2,3,3,2,1,2,,,,,,,1,2,"1,2,6",,1,1,2,3,3,3,5,"3,4,6",,marta.zamarite13@gmail.com
+0,100,339,1,R_8NWZOBwtJTWyfCy,anonymous,EN,"1,2",19,2,2,1,1,4,76,3,,,2,"1,2,4",,3,4,"2,3",,3,2,2,3,2,3,1,2,2,,2,1,1,2,3,1,2,"2,4",,2,2,3,1,2,2,,1,1,2,3,2,5,5,"1,3",,
+0,100,679,1,R_7fvyrgbsAZmSul9,anonymous,EN,"1,2",6,2,1,2,,1,44,1,Health Sciences,,3,,,4,,,,,,,,,,1,2,"2,4,6",,2,1,2,2,3,2,,,,,,,2,,,,,,,,3,3,5,"2,4",,
+0,100,426,1,R_2JLvxH4RpiEtWQf,anonymous,FA,"1,2",31,2,2,2,,3,90,3,,,2,2,,3,5,4,,3,5,5,4,4,4,1,2,4,,2,1,5,3,3,2,,,,,,,2,,,,,,,,2,5,5,8,????? ?????.,
+0,100,345,1,R_2k0HyimHGuH4c6P,anonymous,EN,"1,2",24,1,1,2,,3,29,3,,,3,,,3,5,4,,"2,5",5,5,4,4,4,1,2,"2,4",,2,4,5,2,3,1,2,4,,1,3,5,2,,,,,,,,2,5,3,"1,7",,
+0,100,503,1,R_2Lv3ZGDsRxF1DZ0,anonymous,FA,"1,2",26,1,4,2,,3,90,3,,,3,,,3,5,"2,5",,3,2,2,3,4,1,1,3,"2,3",,2,3,5,3,2,2,,,,,,,2,,,,,,,,2,6,6,"3,4",,
+0,100,309,1,R_4TPvW2o403DQfst,anonymous,FA,"1,2",25,1,3,2,,3,90,3,,,3,,,4,,,,,,,,,,1,2,2,,2,4,5,3,3,2,,,,,,,2,,,,,,,,3,4,4,2,,
+0,100,913,1,R_2yPcw0HieSFz7y1,anonymous,FA,"1,2",20,2,3,2,,4,90,3,,,2,"1,2,3,4",,4,,,,,,,,,,1,2,4,,2,1,3,2,3,2,,,,,,,2,,,,,,,,2,5,5,"1,2,3",,Melika.karimibil90@gmail.com
+0,100,569,1,R_8ewcmQ0bNldPtAa,anonymous,FA,"1,2",21,2,3,1,1,4,196,3,,,1,1,,4,,,,,,,,,,1,2,3,,2,1,1,3,3,2,,,,,,,2,,,,,,,,2,4,3,"1,2",,Paris.blue68@yahoo.com
+0,100,366,1,R_2Ovqy5jND7VgyyN,anonymous,FA,"1,2",29,2,2,1,1,4,90,3,,,2,"1,2",,3,5,3,,2,2,3,4,4,4,1,2,4,,2,1,5,3,2,2,,,,,,,2,,,,,,,,2,6,5,"1,3",,Leilaa.kharazi@gmail.com
+0,100,368,1,R_8QO7v5WG7SSfSV3,anonymous,IT,"1,2",22,2,2,2,,3,94,3,,,2,3,,4,,,,,,,,,,1,2,1,,3,1,1,2,3,2,,,,,,,2,,,,,,,,2,5,5,2,,
+0,100,391,1,R_8tHzxKetj5Bjh3X,anonymous,EN,"1,2",38,2,2,2,,4,92,3,,,3,,,4,,,,,,,,,,1,2,1,,3,1,2,1,3,2,,,,,,,2,,,,,,,,2,6,3,"1,2,3,4",,
+0,100,13990,1,R_8lCGu1TE720aVah,anonymous,IT,"1,2",66,1,3,1,1,1,94,2,,Meccanica ,3,,,3,5,1,,3,5,5,4,4,4,1,2,1,,4,4,5,3,3,2,,,,,,,2,,,,,,,,3,3,3,7,,
+0,100,66120,1,R_2Bb10j5EbuvpgKI,anonymous,IT,"1,2",61,2,3,1,1,1,196,3,,,3,,,4,,,,,,,,,,1,2,4,,4,1,1,3,2,2,,,,,,,2,,,,,,,,2,6,4,2,,
+0,100,694,1,R_8iYVijNAAYSMIDf,anonymous,FA,"1,2",28,2,3,1,1,4,90,3,,,2,"1,2,3",,3,4,"2,3",,3,2,2,3,2,3,1,2,"2,3",,2,1,5,3,3,1,2,3,,2,2,5,1,2,3,,1,5,2,3,2,5,6,4,,Mariamnaghdi@gmail.com
+0,100,216,1,R_2Pb50fHbOVnHosj,anonymous,FA,"1,2",19,1,1,2,,3,90,2,,,4,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,2,4,"1,2,3",,Amirrezaebrahimi7091@gmail.com
+0,100,198,1,R_84cL2PiyDLSjE8Z,anonymous,FA,"1,2",29,1,3,1,2,4,90,3,,,3,,,4,,,,,,,,,,1,2,2,,2,4,5,3,3,2,,,,,,,2,,,,,,,,3,3,3,"1,2",,Ataoamir@gmail.com
+0,100,263,1,R_2wLUdJ9DOkZEvRL,anonymous,EN,"1,2",23,2,1,2,,4,90,3,,,2,"1,3",,4,,,,,,,,,,1,2,2,,2,3,5,3,2,2,,,,,,,2,,,,,,,,3,3,3,"1,2",,
+0,100,2318,1,R_2zzFZeAbrnQQouA,anonymous,EN,"1,2",18,2,3,2,,3,90,3,,,2,"1,2",,3,5,"2,3,4",,"2,3",2,2,4,4,3,1,2,"2,3,4",,2,1,1,2,2,1,2,"2,3",,1,2,3,2,,,,,,,,2,6,6,8,I actually do not find it hard it might sound risky but when it comes to my baby’s health I am sure I will get a specialist’s opinion ,Heidarpoormaral@gmail.com
+0,100,1094,1,R_8tStQP6zR4R3TC9,anonymous,EN,"1,2",23,2,1,2,,4,90,3,,,2,3,,4,,,,,,,,,,1,2,2,,2,1,5,2,2,2,,,,,,,2,,,,,,,,3,5,5,"1,2",,
+0,100,655,1,R_9f2Leo5U8deoEmi,anonymous,EN,"1,2",28,1,2,1,1,4,90,3,,,2,"1,2,3,4",,3,4,3,,3,2,5,3,4,4,1,2,"1,4",,2,4,5,2,2,2,,,,,,,2,,,,,,,,3,3,3,2,,Mehrdad@seirafi.net
+0,100,551,1,R_8cZgNO4WNIbxZnc,anonymous,FA,"1,2",17,1,2,2,,3,90,2,,?????? ???? ? ?? ? ???? ??????,3,,,3,5,2,,5,5,5,4,4,4,1,2,2,,4,4,5,3,3,2,,,,,,,2,,,,,,,,2,5,5,1,,Mojtababaghouli@gmail.com
+0,100,1832,1,R_2mJ0CXgMKFDPbXa,anonymous,FA,"1,2",47,2,1,1,1,4,90,3,,,3,,,3,5,2,,3,5,5,4,4,3,1,2,"2,4",,2,1,1,1,3,2,,,,,,,2,,,,,,,,2,3,4,2,,
+0,100,1279,1,R_8PhRgA5f1UWeiJS,anonymous,FA,"1,2",47,2,3,1,1,2,90,3,,,3,,,4,,,,,,,,,,1,2,4,,2,4,1,3,3,2,,,,,,,2,,,,,,,,3,4,5,1,,
+0,100,698,1,R_869Wm49ynmmXezz,anonymous,EN,"1,2",18,2,1,2,,4,90,3,,,3,,,4,,,,,,,,,,1,2,"1,2,4",,2,3,5,2,2,2,,,,,,,2,,,,,,,,2,5,6,4,,
+0,100,853,1,R_8EFCwIoPqlOUcYp,anonymous,FA,"1,2",47,2,3,1,1,4,90,1,??????,,3,,,3,5,4,,2,5,5,4,4,4,1,2,6,,2,1,5,1,2,2,,,,,,,2,,,,,,,,3,6,4,7,,
+0,100,552,1,R_2fI1o99AvXlV0RT,anonymous,FA,"1,2",38,2,3,1,2,4,90,3,,,1,"3,4",,4,,,,,,,,,,1,1,"3,5",,2,4,1,2,2,2,,,,,,,2,,,,,,,,3,3,3,1,,nkaynama@gmail.com
+0,100,399,1,R_5DbzVeUK6KgBMID,anonymous,EN,"1,2",28,2,3,1,1,3,197,1,Health administration ,,1,"1,2",,3,4,3,,"1,2,3",2,2,4,2,4,1,2,6,,2,1,5,2,2,2,,,,,,,2,,,,,,,,2,5,5,8,,
+0,100,49433,1,R_2Vydp5JSvJLjO4s,anonymous,EN,"1,2",28,2,3,1,1,3,90,3,,,3,,,4,,,,,,,,,,1,2,"1,2,4",,3,1,3,3,2,2,,,,,,,2,,,,,,,,2,3,5,"1,3,7",,vira.ghafari@gmail.com
+0,100,386,1,R_22X7IWaCwqshlhD,anonymous,NL,"1,2",31,2,3,1,1,3,133,1,patiëntvertegenwoordiger richtlijn nieraandoening en kinderwens,,2,"1,2",,3,4,"2,3",,3,2,2,3,2,3,1,2,4,,2,1,2,2,3,2,,,,,,,1,2,1,,1,1,2,3,3,3,5,"4,8",dragerstest was geen tijd meer voor i.v.m. al begonnen zwangerschap. D.m.v. extra echo's werd groei baby in de buik in de gaten gehouden.,sydneybesselink@hotmail.com
+0,100,420,1,R_2lNkRBChQ3ZBJW9,anonymous,EN,"1,2",23,2,2,2,,4,90,3,,,3,,,4,,,,,,,,,,1,2,4,,4,1,2,3,2,2,,,,,,,2,,,,,,,,2,4,5,"2,7",,Heidari2017@gmail.com
+0,100,75112,1,R_8hteOF5bJatIt9C,anonymous,NL,"1,2",16,2,2,2,,4,133,3,,,3,,,3,5,4,,"2,3",1,5,4,4,3,1,2,"4,6",,2,1,5,2,3,2,,,,,,,2,,,,,,,,3,3,5,8,Als dit nodig zou zijn zou ik het doen,nmjroes@gmail.com
+0,100,718,1,R_2w44FfJeRANfpTG,anonymous,EN,"1,2",4,2,1,2,,3,22,1,Psychology ,,3,,,4,,,,,,,,,,1,2,6,,2,2,3,2,1,1,2,"2,6",,1,1,5,2,,,,,,,,3,2,4,8,It isn’t spoken about a lot in media or day-to-day life. You only hear about it in education and no where else (if you don’t seek out for it). Because of that I would be more skeptic about these technologies and as a result won’t be willing to use them.,so.ojo@student.maastrichtuniversity.nl
+0,100,320,1,R_8inuyEmM2PS4Ri1,anonymous,EN,"1,2",12,1,2,2,,4,133,2,,Healthcare ,3,,,4,,,,,,,,,,1,2,"1,6",,2,3,2,2,2,2,,,,,,,1,2,6,,1,1,2,3,2,4,6,8,Information is readily available online. But then you hsole to get all answers and not miss anything ,Imagineingram@gmail.com
+0,100,1539,1,R_5lrJQL1WWlVpKGD,anonymous,EN,"1,2",8,1,3,2,,2,48,3,,,3,,,4,,,,,,,,,,1,2,2,,2,1,5,1,3,2,,,,,,,2,,,,,,,,5,2,4,"1,2,3,4,6",,isaiahsmith96@outlook.com
+0,100,1383,1,R_2wsobGKr8kgjqyz,anonymous,EN,"1,2",4,1,1,2,,3,133,1,Biomedical science ,,3,,,3,5,"2,3,6",,3,1,2,3,1,3,1,2,"1,2,3,6",,2,1,1,1,3,1,2,"1,3",,1,2,3,2,,,,,,,,4,2,4,8,I have no problems so far,sebastianbrown297@gmail.com
+0,100,1293,1,R_8PdHK0duzE3z7yo,anonymous,FA,"1,2",31,2,3,1,1,1,90,3,,,3,,,3,5,4,,"2,3",4,2,4,2,3,1,2,4,,2,1,5,2,2,2,,,,,,,1,2,7,?????? ?????,1,5,4,4,2,6,5,2,,najmi.nafiseh1358@gmail.com
+0,100,226,1,R_83BJ0MOcl5ZDwiA,anonymous,EN,"1,2",6,1,1,2,,1,29,3,,,2,1,,4,,,,,,,,,,1,2,2,,4,1,2,2,2,2,,,,,,,2,,,,,,,,2,5,5,"1,7",,n.biard@student.maastrichtuniversity.nl
+0,100,855,1,R_8M46WF8Z10eyH1n,anonymous,DE,"1,2",6,2,1,2,,1,76,1,Psychologie,,3,,,3,5,7,Schule: Biologieunterricht,3,2,2,3,4,3,1,2,7,Schule: Biologieunterricht,2,1,1,2,3,1,2,7,Schule: Biologieunterricht ,2,2,3,2,,,,,,,,3,2,5,"6,8","Solange es keine Anzeichen, oder Vermutungen auf Anomalien und Risiko gibt, gibt es auch keinen Grund geben solche Tests durchzuführen.",l.bresic@student.maastrichtuniversity.nl
+0,100,861,1,R_70cSxPpiMaxA1bb,anonymous,FA,"1,2",28,2,3,1,1,3,90,3,,,3,,,3,5,3,,3,2,2,3,2,3,1,2,2,,2,1,5,1,2,2,,,,,,,2,,,,,,,,2,5,5,3,,Azinayeb61@gmail.com
+0,100,319,1,R_2GCjLgwPRenWcdg,anonymous,EN,"1,2",5,1,1,2,,1,76,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,4,3,"1,2,3,6",,vg.saucedo04@gmail.com
+0,100,136,1,R_8o0iuTcO3PB2Klz,anonymous,EN,"1,2",12,1,1,2,,3,90,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,3,3,1,,xtrading110x@gmail.com
+0,100,301,1,R_8hgYCmhBxbB3erw,anonymous,FA,"1,2",37,2,3,1,1,4,90,3,,,3,,,4,,,,,,,,,,1,2,4,,2,4,5,1,3,2,,,,,,,2,,,,,,,,3,4,5,1,,????? ?????
+0,100,237,1,R_8oGpRZofSMJN0lP,qr,EN,"1,2",7,2,1,2,,3,133,1,Public Health,,3,,,4,,,,,,,,,,1,2,6,,4,4,5,1,2,2,,,,,,,2,,,,,,,,2,2,3,"2,3,4,6,7",,emilialund0314@gmail.com
+0,100,126,1,R_5SrCqEwvcNi1Ifj,anonymous,EN,"1,2",7,2,2,2,,3,44,1,Life science ,,3,,,4,,,,,,,,,,1,2,4,,2,1,2,2,3,2,,,,,,,2,,,,,,,,2,3,3,"1,2,3",,
+0,100,393,1,R_2eRk85pnwoBcJej,qr,EN,"1,2",6,1,1,2,,3,56,1,European Public Health,,3,,,3,5,6,,3,5,5,4,4,4,1,2,"1,2,4,6",,2,1,5,2,3,1,2,6,,4,3,5,2,,,,,,,,4,5,5,3,,vojtechpavrovsky@gmail.com
+0,100,604,1,R_1nxfgZwR2F64UVf,anonymous,FA,"1,2",28,2,3,1,1,3,90,3,,,2,"1,3",,3,5,2,,3,5,5,4,4,4,1,2,4,,2,1,1,3,2,2,,,,,,,2,,,,,,,,2,3,3,"2,4",,Sahara.yo11@gmail.com
+0,100,768,1,R_2fHmiW8DYAZoPGn,qr,NL,"1,2",5,2,2,2,,1,133,1,European Public Health,,3,,,3,5,"2,4",,3,2,5,4,2,3,1,2,"1,2,4",,2,1,1,2,2,1,2,2,,1,2,3,2,,,,,,,,3,3,5,"4,8",ik zou het lastig vinden na de test een keuze te maken over het wel of niet voortzetten van de zwangerschap in geval van (ernstige) afwijkingen,irisvanderwielen@gmail.com
+0,100,543,1,R_81HEIVtpurlAUUW,qr,EN,"1,2",6,2,2,2,,2,188,1,European Public health,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,1,2,1,3,2,,,,,,,2,,,,,,,,2,3,3,2,,Stargirltali@gmail.com
+0,100,1260,1,R_1zIOip2AzoaBGI2,anonymous,FA,"1,2",31,2,2,2,,3,90,3,,,2,1,,3,5,4,,3,2,5,3,2,3,1,2,4,,2,3,5,2,3,2,,,,,,,2,,,,,,,,2,6,5,7,,Nazi_p58@yahoo.com
+0,100,4910,1,R_2nGJXzisWdvNK9q,anonymous,FA,"1,2",21,2,3,1,1,3,90,3,,,1,"1,3",,3,5,3,,1,3,4,3,4,4,1,2,1,,1,4,2,2,2,2,,,,,,,2,,,,,,,,3,3,3,1,,Masideniz2018@gmail.com
+0,100,243,1,R_3HA5znMdj2nv3RT,anonymous,EN,"1,2",5,2,1,2,,3,44,1,Biology and Pharmacology ,,3,,,4,,,,,,,,,,1,2,"1,2,6",,2,1,2,3,1,2,,,,,,,2,,,,,,,,3,4,5,"1,7",,
+0,100,215,1,R_2RPpPNqC1Qmntm8,anonymous,FA,"1,2",7,2,2,2,,3,90,3,,,2,3,,4,,,,,,,,,,1,2,2,,2,4,2,3,3,2,,,,,,,2,,,,,,,,3,2,4,1,,
+0,100,514,1,R_23DXXqmDSu6WmDW,qr,NL,"1,2",5,1,1,2,,3,133,1,Europese Publieke Gezondheid (EPH),,3,,,3,6,"1,2,4,6",,3,2,2,2,2,4,1,2,"1,2,4,6",,2,1,1,2,2,2,,,,,,,1,3,2,,1,1,2,3,5,2,4,1,,s.gerretsen@student.maastrichtuniversity.nl
+0,100,245,1,R_6fkgEFIot4ABb6p,anonymous,EN,"1,2",32,1,3,2,,4,44,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,5,5,"1,2,3,5",,Allen.eb2023@gmail.com
+0,100,341,1,R_8uq1c16oivjVLIB,anonymous,EN,"1,2",15,2,3,2,,3,90,1,,,2,3,,4,,,,,,,,,,1,2,4,,3,4,5,3,3,2,,,,,,,2,,,,,,,,2,4,5,8,,Farimahq74@gmail.com
+0,100,148,1,R_2WOIpGSDldjIrwI,anonymous,EN,"1,2",5,2,1,2,,1,76,3,,,3,,,4,,,,,,,,,,1,2,"2,6",,2,1,1,1,2,2,,,,,,,2,,,,,,,,2,3,3,"1,3",,nia.kuehne@icloud.com
+0,100,214,1,R_8KUxd9EAck2upHj,anonymous,EN,"1,2",3,2,1,2,,1,92,3,,,2,1,,4,,,,,,,,,,1,2,"1,2,3",,2,4,1,3,3,2,,,,,,,2,,,,,,,,2,6,5,"1,3",,enitumijams@gmail.com
+0,100,486,1,R_8FRtkCX2cqQwfeQ,qr,EN,"1,2",6,2,2,2,,1,133,1,EPH,,3,,,3,5,"2,6",,3,2,2,3,4,3,1,2,"1,2,6",,2,1,5,2,2,1,2,6,,1,1,3,1,2,"1,6",,1,1,2,3,3,2,5,1,,devanshi.um@gmail.com
+0,100,186,1,R_399RuK2AtrY27Hy,anonymous,EN,"1,2",5,2,2,2,,3,44,1,Biopharmacology,,2,"1,3,4",,4,,,,,,,,,,1,2,6,,2,1,2,3,3,2,,,,,,,2,,,,,,,,2,4,3,"1,7",,
+0,100,1047,1,R_3UacTBERQrCfMrU,anonymous,FA,"1,2",28,2,3,1,1,4,90,1,?????????,,2,1,,3,5,"6,7",?? ???? ????,3,2,2,4,2,3,1,2,"3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,5,6,8,??? ?? ????? ???? ????,Samirayousefipoor43@gmail.com
+0,100,117,1,R_85adq2be2JUPUAN,anonymous,EN,"1,2",12,1,1,2,,4,133,3,,,2,1,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,3,4,"1,2",,Chengxianggu98@gmail.com
+0,100,940,1,R_8QVvy1fHheX9nCe,anonymous,FA,"1,2",28,2,3,1,1,1,90,3,,,2,1,,3,5,4,,3,2,2,3,3,3,1,2,1,,2,1,5,1,2,1,2,2,,1,2,3,1,2,2,,1,5,2,4,2,6,4,1,,Rahelehemati61@gmail.com
+0,100,200,1,R_1R6SHhddYiB6ewV,anonymous,EN,"1,2",8,2,2,2,,3,94,3,,,3,,,4,,,,,,,,,,1,2,"1,2",,3,4,5,2,2,2,,,,,,,2,,,,,,,,3,5,4,"4,7",,
+0,100,216,1,R_3QEvMOtF7R3lYku,anonymous,EN,"1,2",5,2,1,2,,3,196,1,Biomedical science,,2,"1,3",,4,,,,,,,,,,1,2,"1,2,3,4,6",,2,1,1,2,3,1,2,6,,1,3,2,2,,,,,,,,2,5,6,"1,2,3",,nevecarrington@gmail.com
+0,100,401,1,R_8CPofNjYCKZpvAa,anonymous,NL,"1,2",8,1,2,2,,4,133,3,,,3,,,4,,,,,,,,,,1,2,"1,2,4",,2,1,5,2,2,2,,,,,,,1,2,4,,1,1,2,3,3,5,6,1,,
+0,100,765,1,R_8rCG64FmhzO1sOL,qr,EN,"1,2",8,2,2,2,,1,94,1,European Public Health,,3,,,3,5,6,,3,2,2,2,2,3,1,2,6,,2,1,1,2,2,1,2,6,,1,2,3,1,2,6,,1,1,2,3,4,5,6,4,,noemibusnelli2002@gmail.com
+0,100,322,1,R_2OJfk3xChaEwxyg,qr,EN,"1,2",7,2,2,2,,1,21,1,Public health,,2,"1,2,3",,3,5,"4,6",,3,2,2,4,1,2,1,2,"2,4",,2,1,5,2,3,2,,,,,,,2,,,,,,,,3,5,3,"4,8",Fear of potential drawbacks/reprecussions of doing these treatments/tests,sofiamm311@gmail.com
+0,100,541,1,R_2xzB1blD4kiVaxB,anonymous,EN,"1,2",7,1,1,2,,3,133,1,Medicine,,3,,,3,5,6,,3,2,2,3,1,3,1,2,6,,3,1,1,2,3,2,,,,,,,2,,,,,,,,4,3,5,8,"It's not hard, just maybe not in my interest until I need to know the information.",n.gabbidon@student.maastrichtuniversity.nl
+0,100,211,1,R_12jYgqB9tjUnjBD,anonymous,NL,"1,2",7,2,2,2,,3,133,1,Bedrijfseconomie,,3,,,4,,,,,,,,,,1,2,"1,4,7",Zo ben ik ontstaan,3,1,1,2,3,2,,,,,,,2,,,,,,,,2,3,5,"1,2,3,4,7",,Mirtheloeffen1@gmail.com
+0,100,603,1,R_2pCrQ3HyoQ8Ge2J,qr,EN,"1,2",13,1,2,2,,1,133,1,European Public Health,,2,5,A family member suffered two miscarriages ,3,5,6,,"2,3",2,2,4,2,4,1,2,"1,2,6",,2,3,5,2,3,2,,,,,,,1,2,2,,1,1,2,3,4,3,5,4,,Sebastien.vaneck@gmail.com
+0,100,584,1,R_3yqMgIBsFlGue62,anonymous,EN,"1,2",6,2,1,2,,3,133,1,Biomedical sciences ,,3,,,3,5,6,,3,2,2,4,2,3,1,2,6,,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,2,5,1,,
+0,100,284,1,R_8bTpJSE8c6nT12a,qr,EN,"1,2",4,2,1,2,,2,154,3,,,3,,,3,5,"1,2,3",,2,4,3,3,3,3,1,2,"2,5",,2,2,2,2,2,1,2,"2,3,4",,2,2,2,2,,,,,,,,4,4,4,"3,5",,
+0,100,652,1,R_8e96vWUvbasE2yN,qr,EN,"1,2",5,1,1,2,,1,133,1,,,2,"1,2,4",,4,,,,,,,,,,1,2,4,,2,1,5,3,2,2,,,,,,,2,,,,,,,,3,3,4,1,,Boris.vrenken@gmail.com
+0,100,268,1,R_8DVjkybuphcDkFw,anonymous,NL,"1,2",7,2,2,2,,3,133,1,Toegepaste psychologie,,3,,,4,,,,,,,,,,1,2,2,,3,1,2,3,3,2,,,,,,,2,,,,,,,,2,4,3,2,,
+0,100,434,1,R_8D2fRE8R9nTSVYr,anonymous,RU,"1,2",7,2,2,2,,3,104,1,????????,,3,,,4,,,,,,,,,,1,2,"2,4,6",,2,4,1,3,2,2,,,,,,,2,,,,,,,,2,3,4,2,,hohpolina18@gmail.com
+0,100,479,1,R_8GCOd9E5990CBax,anonymous,RU,"1,2",30,2,3,1,1,3,104,3,,,3,,,3,4,3,,3,2,5,3,4,4,1,2,1,,2,4,5,3,3,2,,,,,,,2,,,,,,,,5,3,2,1,,
+0,100,371,1,R_22atTSewXnXP0i5,anonymous,RU,"1,2",25,2,1,2,,1,104,3,,,3,,,3,6,2,,3,1,5,3,4,3,1,2,2,,2,1,1,2,3,2,,,,,,,1,2,2,,1,5,3,4,2,2,2,7,,jevgenijawin@gmail.com
+0,100,200,1,R_2EYWoWnAf4WZAMN,anonymous,EN,"1,2",6,2,2,2,,1,104,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,2,4,1,,
+0,100,277,1,R_8WCIzgqCjsW1A29,anonymous,EN,"1,2",4,1,2,2,,1,104,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,3,5,4,"2,3",,
+0,100,294,1,R_2uCKbsxdM79uwbo,anonymous,RU,"1,2",39,1,3,1,1,3,104,3,,,2,1,,4,,,,,,,,,,1,1,"2,3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,2,4,3,"1,2,7",,
+0,100,631,1,R_8y9kAaw6X8K8FiX,anonymous,RU,"1,2",30,2,3,1,1,3,104,3,,,1,"1,3,4",,4,,,,,,,,,,1,1,5,,2,1,2,3,2,2,,,,,,,2,,,,,,,,3,3,5,2,,svetlana.rks@gmail.com
+0,100,577,1,R_8qRhg4rmOlu413P,anonymous,RU,"1,2",10,1,2,2,,2,196,3,,,2,2,,4,,,,,,,,,,1,2,7,,3,1,5,3,3,2,,,,,,,2,,,,,,,,4,4,4,1,,Perepelpica@gmail.com
+0,100,876,1,R_8OPBp0Bs6CX9M9y,anonymous,RU,"1,2",4,2,2,2,,1,104,3,,,2,"1,2",,4,,,,,,,,,,1,2,"1,2,4",,2,1,2,3,3,2,,,,,,,2,,,,,,,,2,3,6,1,,
+0,100,574,1,R_81MMkvijA8xm2Lv,anonymous,RU,"1,2",41,2,3,1,1,4,104,2,,??????????,1,"1,4",,4,,,,,,,,,,1,1,"3,5,6",,2,1,2,2,3,2,,,,,,,2,,,,,,,,3,3,3,7,,
+0,100,483,1,R_8gqfhjCuyEfd8Bq,anonymous,RU,"1,2",6,1,1,2,,1,104,1,????????,,3,,,3,5,"3,6",,3,2,2,3,2,4,1,2,1,,2,4,3,3,2,2,,,,,,,2,,,,,,,,3,3,5,3,,
+0,100,3193,1,R_264LYCp6FSeq84I,anonymous,RU,"1,2",38,2,2,1,1,4,104,2,,????????,2,"2,4",,4,,,,,,,,,,1,2,"1,2,3,4",,2,3,1,2,2,2,,,,,,,2,,,,,,,,3,3,4,8,??? ??? ???????????,
+0,100,945,1,R_2GrY9y3vVXKpSBz,anonymous,RU,"1,2",34,1,3,1,1,4,104,3,,,3,,,3,4,"2,3",,3,2,2,3,1,4,1,2,1,,2,3,5,2,2,1,2,2,,1,2,3,1,2,2,,1,1,2,3,5,3,5,8,??????,
+0,100,271,1,R_2EJSFI8gjntgMBM,anonymous,RU,"1,2",21,2,3,2,,2,104,4,,,1,1,,3,5,4,,3,2,5,4,4,4,1,1,5,,2,3,1,2,2,1,2,3,,1,3,5,2,,,,,,,,2,2,3,4,,
+0,100,461,1,R_26EBDfOge7kJ3Bn,anonymous,RU,"1,2",33,2,1,1,1,4,104,2,,???????,3,,,4,,,,,,,,,,1,2,2,,4,1,1,1,3,2,,,,,,,2,,,,,,,,3,3,5,7,,
+0,100,240,1,R_20nMPaJgw7ngIzD,anonymous,RU,"1,2",21,2,3,1,1,2,104,1,????????? ,,2,"1,4,5",?????????? ???????,4,,,,,,,,,,1,2,"2,3,4",,2,1,2,2,3,2,,,,,,,2,,,,,,,,3,2,4,7,,
+0,100,416,1,R_2EGgyIBkI5VmG0K,anonymous,RU,"1,2",8,2,2,1,1,2,104,1,?????????,,2,"2,4",,3,5,"2,4",,3,2,2,3,2,4,1,2,"2,4",,2,4,3,3,2,2,,,,,,,2,,,,,,,,3,3,5,8,,
+0,100,493,1,R_2fdlLuB6XSAViAq,anonymous,RU,"1,2",4,2,2,2,,2,104,1,M?szin?bas,,3,,,4,,,,,,,,,,1,2,"1,2,3",,2,1,3,3,3,2,,,,,,,2,,,,,,,,4,4,3,"1,2,3,4,5",,
+0,100,526,1,R_8JR5oKcrvqX0dTi,anonymous,RU,"1,2",21,2,3,1,1,2,104,1,?????????,,2,"1,2",,4,,,,,,,,,,1,2,"1,2,6",,4,3,2,3,3,2,,,,,,,2,,,,,,,,2,3,3,4,,helen40@inbox.lv
+0,100,521,1,R_23TZjWIShrgfGfH,anonymous,RU,"1,2",11,2,3,1,1,1,104,1,?????????,,2,"1,2",,4,,,,,,,,,,1,2,"2,4",,2,1,2,2,2,1,2,2,,1,1,2,1,2,2,,1,1,3,4,2,3,5,"1,4",,paraka@inbox.lv
+0,100,365,1,R_2CfCxrSVL1Yahhs,anonymous,RU,"1,2",4,2,2,2,,1,104,1,????????? ,,3,,,3,5,2,,"2,3",2,5,4,4,4,1,2,2,,2,3,5,3,2,2,,,,,,,2,,,,,,,,3,2,5,"3,4",,jesuspolina849@gmail.com
+0,100,949,1,R_8TWAHOXC7aHaC0p,anonymous,RU,"1,2",17,2,3,1,1,2,104,1,?????????,,1,"1,4",,4,,,,,,,,,,1,1,"4,5",,2,1,3,2,2,2,,,,,,,2,,,,,,,,2,2,6,8,?? ????,edite.sorokina93@gmail.com
+0,100,316,1,R_8ftFKrMLnK1WczD,anonymous,NL,"1,2",20,2,2,1,1,4,133,3,,,3,,,3,4,3,,3,2,2,3,2,3,1,2,"3,4",,2,1,1,3,3,2,,,,,,,2,,,,,,,,5,2,5,2,,
+0,100,282,1,R_8PikkAKOK8USarJ,anonymous,NL,"1,2",29,2,3,1,1,4,133,2,,Huisarts,3,,,3,4,"3,6",,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,1,2,4,,1,2,3,1,2,6,,1,1,2,3,3,3,5,8,Het geeft soms onterecht onzekerheid,Anika_minnes@hotmail.com
+0,100,500,1,R_8NmKofmaom1Kl5D,anonymous,NL,"1,2",29,2,1,1,1,3,133,3,,,1,"4,5",geen partner dus sowieso aangewezen op KID en uiteindelijk IVF,3,4,"2,3,4",,3,2,2,3,2,3,1,1,"1,2,3,4,5",,2,1,1,2,2,1,2,"2,4",,1,2,3,2,,,,,,,,4,3,5,8,"vooral bij NIPT dat de uiting van chromosoomafwijkingen heel breed kan zijn en dat niet vantevoren bekend is, dus hoe weeg je die informatie dan",alettevanharen@outlook.com
+0,100,337,1,R_8XmL950bqizytEi,anonymous,NL,"1,2",25,2,2,1,1,2,133,2,,Helpende,2,6,,3,4,3,,"2,3",2,2,3,2,3,1,2,4,,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,4,2,,Chyntia1985@gmail.com
+0,100,264,1,R_2p3A5j4mHAPjOsX,anonymous,NL,"1,2",26,2,2,1,1,4,133,2,,arts VG,1,"1,2",,3,4,7,werk als anios,3,2,2,3,2,3,1,2,6,,2,1,1,2,1,1,2,6,,2,2,3,1,2,6,,1,1,2,3,5,2,4,8,"ik weet vanuit eerder werk heel goed wat ivf, nipt, pgt inhouden",ehvanderheijden@hotmail.com
+0,100,268,1,R_2x9KRwSPx2vRbYl,anonymous,NL,"1,2",19,2,3,1,1,4,133,1,Klinische chemie,,1,1,,3,4,"2,3,5,6",,3,2,2,3,2,3,1,2,"1,2,6",,2,1,1,2,1,1,2,6,,1,2,3,1,2,"1,6",,1,1,2,3,2,5,3,3,,
+0,100,564,1,R_8qhupo2skEh7jyN,anonymous,NL,"1,2",24,2,3,1,1,4,133,3,,,1,"1,2",,3,4,3,,3,2,2,3,2,3,1,2,6,,2,4,5,2,3,2,,,,,,,2,,,,,,,,5,3,5,4,,fannyvanswaal@gmail.com
+0,100,521,1,R_8eaobqIrBdx3Ffj,anonymous,NL,"1,2",17,2,3,1,1,3,133,3,,,2,1,,3,5,3,,"2,3",5,2,2,2,3,1,2,"3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,5,3,5,6,,
+0,100,339,1,R_2RWliQC0HdurxjQ,anonymous,NL,"1,2",20,2,3,1,1,3,133,3,,,1,"1,2",,3,4,"3,4,5",,3,2,2,3,2,3,1,2,"3,4",,2,1,2,2,2,1,2,4,,1,2,5,1,2,"1,4",,1,1,2,3,3,2,5,4,,Evamans90@hotmail.com
+0,100,249,1,R_2zeWu2AE9XQOk8B,anonymous,NL,"1,2",24,2,1,1,1,4,133,2,,Adviseur samenwerking zorg en welzijn,2,"1,2,3,4",,3,4,"2,3",,3,2,2,3,2,3,1,1,"2,3",,2,1,1,2,1,1,1,"3,5",,1,2,3,1,1,3,,1,1,2,3,2,6,6,8,,Esmay_vos@hotmail.com
+0,100,322,1,R_8FEpbPnsekiy9qh,anonymous,NL,"1,2",21,2,2,1,1,4,133,3,,,2,5,Geen,3,4,3,,3,2,2,3,2,3,1,2,6,,2,3,1,2,2,2,,,,,,,1,2,2,,1,1,2,3,3,5,6,1,,Rendering.r@gmail.com
+0,100,347,1,R_8aTdevQjmRlL7WN,anonymous,NL,"1,2",19,2,2,1,1,4,133,2,,Verpleegkundig onderzoeker,2,"1,2,3,4",,3,4,"3,4,5",,3,2,2,3,2,3,1,2,"2,4",,2,1,1,2,3,2,,,,,,,1,2,4,,1,5,2,3,5,2,5,"7,8",Ik vind niet alles nodig,L.vanzeeland91@gmail.com
+0,100,364,1,R_2e6X666J78uA8a5,anonymous,NL,"1,2",49,2,1,1,1,2,133,3,,,2,"1,2,4",,4,,,,,,,,,,1,2,4,,2,1,2,3,2,2,,,,,,,2,,,,,,,,4,3,4,2,,
+0,100,244,1,R_2eLYaZ49VOGvZLj,anonymous,NL,"1,2",23,2,3,1,1,3,133,3,,,1,"2,5",pcos,3,5,3,,3,2,2,3,2,3,1,2,"1,2",,2,1,1,2,3,2,,,,,,,1,2,2,,1,1,2,3,4,3,4,6,,ytskebouma@hotmail.com
+0,100,362,1,R_2azAn234x6QyI9t,anonymous,NL,"1,2",18,2,3,1,1,2,133,2,,Assurantiën,3,,,3,4,"3,4,5",,3,2,2,3,2,3,1,2,4,,3,4,5,2,3,2,,,,,,,1,2,4,,1,5,2,4,4,5,4,7,,Marlie_Dunnewold@hotmail.com
+0,100,465,1,R_2gi2RBl3Zfzaa51,anonymous,NL,"1,2",16,2,3,1,1,4,133,1,Verpleegkundige ,,2,4,,3,4,"3,6",,"2,3",2,2,3,2,3,1,2,6,,2,1,1,2,1,1,2,6,,1,2,3,1,2,6,,1,1,2,3,2,6,4,8,Het is voor mij niet lastig ,skegoossens@outlook.com
+0,100,261,1,R_28DfPip9UCoMY3D,anonymous,NL,"1,2",17,2,2,1,1,4,133,3,,,2,"2,3",,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2,4",,3,1,5,2,2,2,,,,,,,2,,,,,,,,3,3,5,"1,7",,
+0,100,178,1,R_8zSZgs2M4Kig90i,anonymous,NL,"1,2",14,2,3,1,1,3,133,2,,Geestelijke gezondheidszorg ,2,5,Zelf niet ,3,4,"3,4,5",,3,2,2,3,2,3,2,,,,,,,,,2,,,,,,,2,,,,,,,,6,6,6,6,,
+0,100,667,1,R_86GBBeHyIQSLCeJ,anonymous,NL,"1,2",19,2,3,1,1,4,133,2,,In de GGZ,2,5,Een miskraam,3,4,3,,"2,3",4,2,3,2,3,1,2,"1,3,4",,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,4,5,1,,Marleenveninga@hotmail.com
+0,100,241,1,R_2WVk8sMBgn7bBtf,anonymous,NL,"1,2",14,2,3,1,1,3,133,2,,Palliatieve zorg verpleegkundige ,1,"1,2,3",,3,5,"2,3",,3,2,2,3,2,3,1,2,"2,3,4",,2,1,1,2,2,1,2,4,,1,2,3,1,2,2,,1,1,2,3,5,2,4,6,,Marinda_meeuwsen@hotmail.com
+0,100,249,1,R_8Ja2G3yOiVc8aSj,anonymous,NL,"1,2",13,2,3,1,1,4,133,3,,,2,5,Geen ,3,5,"2,3",,3,2,2,3,2,3,1,2,"4,6",,2,1,2,2,2,2,,,,,,,2,,,,,,,,3,3,4,"2,5,6",,rebeccacstam@gmail.com 
+0,100,237,1,R_8THr3JT54BtWXEm,anonymous,NL,"1,2",20,2,3,1,1,3,133,3,,,2,5,Ik zelf niet. Meerdere collega's wel.,3,4,3,,"2,3",2,2,3,2,3,1,2,"2,4",,2,1,1,3,2,2,,,,,,,2,,,,,,,,3,3,3,2,,Alinda.hettinga@gmail.com
+0,100,605,1,R_8EBj6y2D5p1Xnuq,anonymous,NL,"1,2",24,2,3,1,1,2,133,2,,Ouderenzorg,1,1,,3,4,3,,3,2,2,3,2,1,1,2,2,,2,4,1,2,3,2,,,,,,,1,2,"2,3",,1,1,2,3,4,4,5,7,,Kcvanhaarlem@gmail.com
+0,100,232,1,R_8hfmadybyvrJMPF,anonymous,NL,"1,2",18,2,3,1,1,2,133,2,,Administratie ,2,"1,2,3",,3,5,"2,3,4",,3,2,3,4,2,3,1,2,"2,3,4",,3,1,2,3,1,2,,,,,,,2,,,,,,,,5,2,4,"1,2,3,4,5,6",,Rianne_waaijenberg92@hotmail.com
+0,100,263,1,R_2P7AD6QskMONb6V,anonymous,NL,"1,2",24,2,3,1,1,3,133,3,,,2,"2,3",,3,4,"2,3,4,5",,3,2,2,3,2,3,1,2,"1,2,3,4",,2,1,1,2,2,1,2,2,,1,2,3,1,2,4,,1,1,2,3,3,6,6,8,,
+0,100,1768,1,R_8D7lRlRs1OFbqZH,anonymous,NL,"1,2",16,2,2,1,1,3,133,2,,Logopedie,3,,,3,4,3,,3,2,2,3,2,3,1,2,4,,2,1,5,2,2,2,,,,,,,1,2,4,,1,1,2,3,3,5,5,8,Denk dat ik er wel uit kom,
+0,100,305,1,R_8G0Ra0ZEpoZJR8B,anonymous,NL,"1,2",30,2,3,1,1,3,133,2,,Gehandicaptenzorg ,1,"1,2,3,4",,3,4,"3,6",,3,2,2,3,2,3,1,1,5,,2,1,1,2,2,1,2,3,,1,2,3,1,1,3,,1,1,2,3,2,3,2,8,Niet,
+0,100,314,1,R_2joYt7YRNFBEDAr,anonymous,NL,"1,2",17,2,3,1,1,4,133,1,Psychologie,,2,5,Geen,3,4,3,,3,2,2,3,2,3,1,2,"1,4",,2,1,1,2,3,2,,,,,,,2,,,,,,,,2,4,5,2,,
+0,100,381,1,R_2VeIzeFz6Ks14qK,anonymous,NL,"1,2",16,2,3,1,1,3,133,3,,,3,,,3,4,3,,"2,3",2,2,3,2,3,1,2,2,,2,1,1,2,2,2,,,,,,,2,,,,,,,,5,5,5,8,Geen,hildeschippers94@gmail.com
+0,100,245,1,R_882HskiJBlV3eYV,anonymous,EN,"1,2",11,2,3,1,1,2,133,3,,,1,2,,3,5,3,,"2,3",2,2,3,2,3,1,2,"3,4",,2,1,1,2,2,1,2,4,,1,2,3,1,2,4,,1,1,2,3,3,3,5,7,,amraseelt@hotmail.nl
+0,100,565,1,R_8rVAIb6MQ2C5KYN,anonymous,NL,"1,2",25,2,3,1,1,4,133,3,,,2,2,,3,5,3,,3,2,2,3,2,3,1,2,4,,2,1,5,2,2,2,,,,,,,1,2,"1,4",,1,1,2,3,5,3,5,6,,Lindavdmeer@gmail.com
+0,100,306,1,R_8OZ9mXMUQvLLqLL,anonymous,NL,"1,2",19,2,3,1,1,4,133,3,,,2,5,geen,3,4,"3,4,5",,3,2,2,3,2,3,1,2,"1,2,4",,2,1,5,2,3,2,,,,,,,2,,,,,,,,3,4,4,6,,h.j.weststeijn@gmail.com
+0,100,259,1,R_2jPLYVXSeGh0dcB,anonymous,NL,"1,2",24,2,3,1,1,3,133,3,,,1,1,,3,4,"3,4",,"2,3",2,3,3,2,3,1,2,"1,2,4",,2,1,1,1,3,2,,,,,,,2,,,,,,,,2,3,5,"1,3,4,5,6,7",,imeurs@live.nl
+0,100,245,1,R_2yOPJChxq1ZNQrf,anonymous,NL,"1,2",22,2,3,1,1,4,133,3,,,1,"1,2",,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2,4",,2,4,1,3,3,2,,,,,,,2,,,,,,,,3,5,5,"1,7",,
+0,100,7275,1,R_86dOgAbkpHDU2sN,anonymous,NL,"1,2",25,2,2,1,1,2,133,3,,,1,"1,2,3",,3,5,"2,3,4",,3,2,2,3,2,3,1,1,"2,3,4,5",,2,1,1,2,2,1,2,2,,1,2,3,1,2,2,,1,1,2,3,4,4,5,8,Niet genoeg behoefte aan op voorhand.,sejongerius@gmail.com
+0,100,434,1,R_2IORQ5jU1WDJucF,anonymous,NL,"1,2",19,2,3,1,1,4,133,2,,Interne geneeskunde,2,1,,3,4,"2,3",,3,2,2,3,2,3,1,2,"2,4,6",,2,1,1,2,2,1,2,6,,1,1,4,1,2,6,,1,1,2,3,5,2,5,7,,
+0,100,6048,1,R_82xH1bJmWz8eYfP,anonymous,NL,"1,2",22,2,3,1,1,4,76,2,,Ggz,3,,,3,4,"2,3,4,5",,3,2,2,3,2,3,1,2,"1,4",,2,1,1,2,1,2,,,,,,,1,2,4,,1,1,2,3,4,3,4,8,Geen behoefte aan,M.claddermicus@gmail.com
+0,100,269,1,R_8qF1LPFFmoYHixT,anonymous,RU,"1,2",1,2,1,2,,1,104,3,,,3,,,4,,,,,,,,,,1,2,1,,2,4,1,1,3,2,,,,,,,2,,,,,,,,3,3,4,3,,
+0,100,389,1,R_2LhUzri3wwJ8pdh,anonymous,NL,"1,2",28,2,2,1,1,4,133,3,,,2,2,,3,4,"2,3",,"2,3",2,2,3,2,3,1,2,"2,3,4",,2,1,5,3,2,2,,,,,,,2,,,,,,,,3,4,5,6,,
+0,100,531,1,R_8PF6AZ3yMJ6cW8N,anonymous,NL,"1,2",9,2,3,1,1,2,133,3,,,2,2,,3,4,"3,6",,3,2,2,3,2,3,1,2,"1,4",,2,4,5,2,2,2,,,,,,,2,,,,,,,,2,3,5,"2,4,7",,Regnerusanke@gmail.com
+0,100,273,1,R_8fQ27mQ1VNHBtuC,anonymous,NL,"1,2",30,2,3,1,1,3,133,3,,,1,"1,2,4",,3,4,3,,3,2,2,3,2,3,1,1,"2,3,5",,2,1,1,2,2,2,,,,,,,1,2,4,,1,1,2,3,3,3,5,"1,5",,kgroot80@gmail.com
+0,100,423,1,R_2zOUeJXwtcbYQlr,anonymous,NL,"1,2",31,2,2,1,1,2,133,2,,Huishoudelijke medewerker ,2,5,Pre eclampsie hellp fluxtus,3,4,2,,3,3,3,3,2,1,1,2,4,,3,1,5,2,1,2,,,,,,,2,,,,,,,,2,6,6,1,,Toscakuiper@live.nl 
+0,100,10280,1,R_8hh9o0r03PyYDhT,anonymous,NL,"1,2",17,2,3,1,1,4,133,2,,Klinisch onderzoek ,2,5,Geen,3,4,"3,6",,3,2,2,3,2,3,1,2,"4,6",,2,1,1,1,2,1,2,3,,1,2,3,2,,,,,,,,3,5,5,7,,sannebrouns@gmail.com
+0,100,426,1,R_235led6bliEb4IN,anonymous,NL,"1,2",14,2,3,1,1,2,133,3,,,2,5,1 miskraam ,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2",,2,1,5,3,3,2,,,,,,,2,,,,,,,,3,4,4,"1,2",,Marleenlems@gmail.com
+0,100,509,1,R_2PpEtcBpYmm4AtC,anonymous,NL,"1,2",26,2,3,1,1,2,133,2,,secretaresse maatschap Gynaecologie,2,1,,3,4,3,,3,2,2,3,2,3,1,2,"3,4",,2,1,3,2,1,2,,,,,,,1,2,"3,4",,1,1,2,3,3,4,6,4,,lindameenhorst@gmail.com
+0,100,980,1,R_8RaRj9RZFU5jPZK,anonymous,NL,"1,2",20,2,3,1,1,3,133,3,,,2,2,,3,5,3,,3,2,2,3,2,3,1,2,"2,4",,2,1,1,1,2,2,,,,,,,1,2,5,,1,1,2,3,4,4,5,"4,7",,suzannebosch90@hotmail.com
+0,100,450,1,R_8AtHhymRENXTqIF,anonymous,NL,"1,2",18,2,3,1,1,3,133,2,,Ergotherapeut,3,,,3,4,"1,3,5",,3,2,2,3,2,3,1,2,"1,2",,2,1,5,2,2,2,,,,,,,1,2,3,,1,5,2,3,6,3,4,"4,6",,n.tomasowa@hotmail.com
+0,100,354,1,R_8CH9ozmdYc4lu3H,anonymous,NL,"1,2",17,2,3,1,1,3,133,3,,,2,1,,3,5,"2,3,4,5",,3,2,2,3,2,3,1,2,"2,4",,2,1,2,3,3,2,,,,,,,2,,,,,,,,5,3,4,6,,
+0,100,18650,1,R_2qfHl0F0xp9atr3,anonymous,NL,"1,2",19,2,3,1,1,4,133,3,,,2,5,geen,3,4,"3,4",,3,2,2,3,2,3,1,2,"2,3,4",,2,1,2,3,2,2,,,,,,,2,,,,,,,,3,3,3,4,,beaubinkhorst@hotmail.com
+0,100,6820,1,R_8xqfvaGw2Iv7Jh7,anonymous,NL,"1,2",18,2,3,1,1,4,133,3,,,2,5,Geen,3,4,"1,2,3,4,5",,"2,3",2,2,3,2,3,1,2,"1,2,3,4",,2,4,5,3,2,2,,,,,,,1,2,4,,1,1,2,3,4,3,5,8,Nvt,kiki.peters@live.nl
+0,100,251,1,R_8e3lJp94QB1WjxZ,anonymous,NL,"1,2",24,2,3,1,1,4,133,3,,,2,5,geen,3,4,3,,3,2,2,3,2,4,1,2,"1,2,4",,4,1,5,2,3,2,,,,,,,2,,,,,,,,3,5,5,8,n.v.t.,
+0,100,654,1,R_2j8zpnZOZIAV0hX,anonymous,NL,"1,2",17,2,3,2,,3,133,2,,Ggz,1,5,Secundaire amenorroe,3,5,"3,4",,3,2,2,3,2,3,1,2,"4,6",,2,1,5,1,2,1,2,2,,2,2,3,2,,,,,,,,5,3,5,8,,Sarah_deruiter@hotmail.com
+0,100,319,1,R_2IuTeK3ap0ykI1m,anonymous,EN,"1,2",14,2,3,1,1,4,133,1,Medical software ,,2,"1,2,3,4",,3,4,"2,3",,3,2,2,3,2,3,1,2,"1,2,4,6",,2,1,1,2,2,1,2,6,,1,2,3,1,2,4,,1,1,2,3,5,2,5,8,It is so complex and knowing more doesn't always influence my choice,
+0,100,307,1,R_89utW0EO8w60lbP,anonymous,NL,"1,2",23,2,2,1,1,4,133,2,,Apotheker ,2,6,,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2,6",,2,1,1,1,2,2,,,,,,,2,,,,,,,,5,4,5,8,Nvt,Meikevansteenis@gmail.com
+0,100,322,1,R_8t59QvKGYKZnvig,anonymous,NL,"1,2",19,2,3,1,1,1,133,3,,,1,"1,2,3",,3,5,"2,3",,3,2,2,3,2,3,1,2,"1,2,3,4",,2,1,1,2,3,2,,,,,,,2,,,,,,,,5,4,6,7,,
+0,100,249,1,R_8hXALVKYlG5vPiP,anonymous,NL,"1,2",19,2,3,1,1,3,133,3,,,2,1,,3,4,"3,5",,3,2,2,3,2,3,1,2,"2,4",,2,1,1,2,1,2,,,,,,,2,,,,,,,,5,3,5,"1,4",,bo.vdbk@hotmail.com
+0,100,336,1,R_2OTHv6XR4snBvNy,anonymous,NL,"1,2",29,1,3,1,1,4,133,3,,,1,1,,3,4,"3,4,5",,3,2,2,3,2,3,1,1,"3,4,5",,2,1,1,2,2,2,,,,,,,2,,,,,,,,6,5,5,7,,
+0,100,334,1,R_2gd2kmbmZc3CBv7,anonymous,NL,"1,2",16,2,3,1,1,4,133,3,,,1,"1,3",,3,4,"3,4,5",,3,2,2,3,2,3,1,2,4,,2,1,1,2,1,2,,,,,,,2,,,,,,,,5,3,5,2,,Demyschermij@gmail.com
+0,100,758,1,R_2EIgLBCEI5Zjebn,anonymous,NL,"1,2",27,2,3,1,1,4,133,2,,Rechten,2,1,,3,4,3,,3,2,2,3,2,3,1,2,"2,4",,2,3,1,2,3,1,2,2,,1,2,3,1,2,2,,1,1,2,3,3,3,3,7,,
+0,100,301,1,R_8vYaWHVS6lfD1sT,anonymous,NL,"1,2",20,2,2,1,1,2,133,3,,,2,1,,3,4,"3,4,5",,"2,3,4",2,2,3,2,3,1,2,"2,4",,2,3,5,2,2,2,,,,,,,2,,,,,,,,3,5,5,"2,3",,Kgroteclaes@hotmail.com
+0,100,253,1,R_2WSySC6H8eOPRWg,anonymous,NL,"1,2",20,2,3,1,1,4,133,2,,AIOS Gynaecologie ,2,1,,3,4,"1,2,3,4,5,6",,3,2,2,3,2,3,1,2,"3,4,5,6",,2,1,1,2,2,1,2,"3,6",,1,2,3,1,2,"3,6",,1,1,2,3,2,3,4,8,ik vind het niet lastig ,doortje_croll@hotmail.com
+0,100,596,1,R_8oe8uu7oj4p0R7I,anonymous,NL,"1,2",18,2,3,1,1,3,133,3,,,1,"3,4",,3,5,"2,3,4",,"2,3",5,2,4,2,3,1,1,"2,3,5",,2,1,2,2,2,2,,,,,,,2,,,,,,,,5,3,6,6,,jolientjuh_ikke1@hotmail.com
+0,100,289,1,R_2ux6EsQtFbRLlCt,anonymous,NL,"1,2",16,2,3,1,1,4,133,3,,,2,3,,3,5,3,,3,2,2,3,2,3,1,2,"2,4",,2,1,1,2,2,2,,,,,,,1,2,"1,4",,1,1,2,3,5,3,3,6,,karinzeelenberg@gmail.com
+0,100,453,1,R_2Q4k2M3dySa3YZj,anonymous,NL,"1,2",26,2,2,1,1,3,133,3,,,2,2,,3,4,"2,3,4,5",,3,2,2,3,2,3,1,2,"2,4",,2,1,5,2,2,2,,,,,,,1,2,2,,2,5,2,3,2,3,5,3,,
+0,100,96,1,R_8NyVV64x9bU6CHi,anonymous,NL,"1,2",47,1,1,2,,3,133,2,,wedeka,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,2,2,"1,4",,d.h.zwaneveld@outlook.com
+0,100,1291,1,R_8fBOpNdGwLHeXqr,anonymous,NL,"1,2",22,2,2,1,1,4,133,3,,,1,"1,4",,3,4,"3,4",,3,2,2,3,2,3,1,1,"3,4,6",,2,1,1,2,2,1,2,4,,1,3,5,2,,,,,,,,3,4,6,"1,8",Volledige informatie krijgen is vaak lastig,annanasje@gmail.com
+0,100,324,1,R_2iKEfMVU05vH8FF,anonymous,NL,"1,2",20,2,2,1,1,3,133,2,,Jeugdzorg ,1,"1,3",,3,4,3,,3,2,2,3,2,3,1,2,2,,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,2,2,2,,nienke.wiedijk@hotmail.com
+0,100,98,1,R_21FP26Ww7kcAiIK,anonymous,RU,"1,2",8,1,1,2,,1,104,3,,,3,,,4,,,,,,,,,,2,,,,,,,,,2,,,,,,,2,,,,,,,,2,2,2,1,,aleksandr3001@inbox.lv
+0,100,360,1,R_23d1Xk51rHxOu0d,anonymous,NL,"1,2",30,2,3,1,1,4,133,3,,,2,5,Geen problemen ,3,4,"3,4",,3,2,2,3,2,3,1,2,"2,3,4",,2,4,5,2,1,2,,,,,,,2,,,,,,,,2,6,6,8,Ik zou dit niet lastig vinden,
+0,100,281,1,R_29AMTzgXWWoVdol,anonymous,RU,"1,2",8,1,2,2,,3,104,3,,,3,,,4,,,,,,,,,,1,2,"3,4,5",,2,4,5,1,2,2,,,,,,,2,,,,,,,,3,5,5,7,,Tipure299@gmail.com
+0,100,294,1,R_2rqdlACP0Pnfaov,anonymous,NL,"1,2",21,2,3,1,1,3,133,3,,,2,1,,3,4,3,,3,2,2,4,2,3,1,2,4,,4,4,5,3,3,2,,,,,,,2,,,,,,,,2,5,4,2,,Lonneke_renders@hotmail.com
+0,100,390,1,R_2qCUVvu0hVYPRNR,anonymous,RU,"1,2",51,2,1,1,1,5,104,3,,,2,"1,2",,4,,,,,,,,,,1,2,2,,4,4,5,3,3,2,,,,,,,2,,,,,,,,2,3,3,2,,pampusik3@inbox.lv
+0,100,616,1,R_82fjGnBottaafI0,anonymous,RU,"1,2",45,2,3,1,1,1,104,2,,????????,3,,,3,5,2,,5,5,5,4,4,4,1,2,4,,2,1,1,3,3,2,,,,,,,2,,,,,,,,3,3,3,1,,
+0,0,21,0,R_5rBo0bEV2W6hq66,anonymous,EN,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,100,1537,1,R_8aGQRM7Od41jlJv,anonymous,RU,"1,2",26,2,3,1,1,2,194,3,,,2,1,,3,5,2,,3,4,2,3,2,4,1,2,2,,2,1,1,2,1,1,2,2,,1,2,3,1,2,2,,1,5,2,4,5,3,5,6,,
+0,100,311,1,R_8GWbZ8hRGWEf0IX,anonymous,NL,"1,2",19,2,3,1,1,4,133,3,,,2,2,,3,4,"3,4,6",,3,2,3,3,2,3,1,2,6,,2,1,1,2,3,1,2,"2,7",Tijdens mijn werk,1,2,3,2,,,,,,,,3,3,6,4,,lhhbrand@gmail.com
+0,100,519,1,R_2ZFgy3wRialDT7H,anonymous,NL,"1,2",15,2,3,1,1,3,133,2,,Gehandicaptenzorg ,3,,,3,4,"2,3,4,5,6",,"2,3",2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,5,2,1,1,2,2,,1,3,5,2,,,,,,,,5,3,5,"4,6",,Krissie-verstappen@hotmail.nl
+0,100,356,1,R_2thhQW1CREI1IMF,anonymous,RU,"1,2",40,2,3,1,1,4,104,3,,,3,,,4,,,,,,,,,,1,2,"1,2,4",,3,1,1,1,3,2,,,,,,,1,2,2,,1,4,3,4,2,3,3,1,,
+0,100,547,1,R_2jSichHPdVhEJyN,anonymous,RU,"1,2",12,2,3,1,1,4,104,1,???????? ????????,,2,"1,3,4",,3,4,2,,"1,3",2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,2,2,2,1,2,2,,1,2,3,2,,,,,,,,2,2,5,7,,
+0,100,461,1,R_8IIv6l8Jp3uunVn,anonymous,NL,"1,2",21,2,3,1,1,3,133,3,,,2,5,Na 11 maanden een zwangerschap die miskraam werd. Daarna duurde het 8 maanden tot een 2e zwangerschap,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2,4",,2,1,1,3,2,2,,,,,,,1,2,4,,1,1,2,3,3,5,5,4,,
+0,100,328,1,R_8ptjAX6YkBHADqS,anonymous,NL,"1,2",19,2,3,1,1,2,133,3,,,1,"1,2",,3,4,"3,4",,"2,3",2,2,3,2,3,1,2,"2,4",,2,1,1,2,3,2,,,,,,,2,,,,,,,,5,2,5,2,,melvandenbrink@gmail.com
+0,100,523,1,R_2vQtyCrC7YAs13P,anonymous,NL,"1,2",25,2,3,2,,3,133,3,,,2,"1,2",,4,,,,,,,,,,1,2,"1,2,4",,2,1,1,2,2,1,2,"2,4",,1,2,3,1,2,2,,1,1,2,3,2,6,6,2,,lotta_luijten@hotmail.com
+0,100,1117,1,R_817KHnf5GoPTWM6,anonymous,RU,"1,2",18,1,3,1,1,4,104,3,,,3,,,3,4,4,,"2,3",2,1,4,4,3,1,2,1,,2,1,1,2,3,2,,,,,,,2,,,,,,,,3,3,4,"2,4",,
+0,100,541,1,R_8mXUqBtvKd7LKLv,anonymous,NL,"1,2",19,2,3,1,1,3,133,2,,Horeca kantoor,1,"1,2,4",,3,4,"3,4,5",,3,2,2,3,2,3,1,1,"2,3,5",,2,3,1,2,2,2,,,,,,,2,,,,,,,,4,5,3,"2,3,4",,
+0,100,294,1,R_8qk6WM1vsD3Dvg1,anonymous,NL,"1,2",20,2,3,1,1,4,133,3,,,2,5,geen,3,4,"3,4",,3,2,2,3,2,3,1,2,"1,2",,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,3,5,1,,l.bargerbos@gmail.com
+0,100,515,1,R_84PolvzYIN30cKC,anonymous,EN,"1,2",15,3,4,3,,4,78,2,,,3,,,3,5,3,,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,3,5,2,2,1,2,7,,2,2,3,2,,,,,,,,4,4,4,"4,5",,kanerediona@gmail.com
+0,100,617,1,R_2i9yT1MKNumGVtV,anonymous,NL,"1,2",19,2,3,1,1,3,133,3,,,2,5,Geen van alle,3,4,3,,"2,3",2,2,3,2,3,1,2,4,,2,1,1,3,1,2,,,,,,,1,2,"2,4",,1,5,2,3,3,4,5,"4,7",,Slcsteijger@gmail.com
+0,100,415,1,R_8e9FygmI3PGyn0t,anonymous,NL,"1,2",19,2,2,1,1,3,133,2,,Geboortezorg,1,3,,3,4,"3,4",,3,2,2,3,2,3,1,1,"3,4,5",,2,1,1,2,2,1,2,"5,7",Werk,1,2,3,1,2,7,Werk,1,1,2,3,5,2,4,6,,florienvanrij@gmail.com
+0,100,642,1,R_8JvzLOu4wWU7ZHH,anonymous,NL,"1,2",19,2,3,1,1,4,133,3,,,3,,,3,4,"2,3,4",,3,2,2,3,2,3,1,2,"1,2",,2,1,2,2,3,2,,,,,,,2,,,,,,,,4,5,3,7,,anne.meilien@gmail.com
+0,2,21,0,R_2OBjy97UMbuE5Gr,anonymous,RU,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,2,11,0,R_2uQlvHwSa2J91vI,anonymous,EN,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,2,10,0,R_8MSDnLOix8YjQOZ,anonymous,NL,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,28,85,0,R_8OGUB4RYiFHF1R1,anonymous,NL,"1,2",21,2,2,1,1,3,133,3,,,3,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,28,156,0,R_20N6TaPTPsyHZvx,anonymous,NL,"1,2",28,2,3,1,1,4,133,2,,Patiëntenorganisatie,3,,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,2,11,0,R_8GTFEE49B10SHYk,anonymous,NL,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+0,91,151,0,R_89fTZAeJ67zAUaT,anonymous,RU,"1,2",5,1,1,2,,5,16,3,,,3,,,4,,,,,,,,,,1,2,1,,1,1,1,3,3,2,,,,,,,2,,,,,,,,,,,,,
+0,100,670,1,R_2cAVQxMqNiSpwad,anonymous,NL,"1,2",16,2,3,1,1,3,133,3,,,2,"1,5",Bewust alleenstaande moeder,3,4,"2,3,4,5",,3,2,2,3,2,3,1,2,"1,2",,2,1,5,2,3,2,,,,,,,1,2,"1,2",,1,5,2,3,3,3,5,8,geen van bovenstaande,femkedejager94@hotmail.com
+0,100,336,1,R_83PbGyKigZboso1,anonymous,NL,"1,2",22,2,2,1,1,4,133,2,,Techniek docent ,2,5,Ik heb zelf geen problemen ervaren,3,4,"3,4",,3,2,2,3,2,3,1,2,4,,2,1,1,2,2,2,,,,,,,2,,,,,,,,3,5,4,4,,H.m.hekkelman@gmail.com
+0,100,266,1,R_8n5oE6EQ3zikENP,anonymous,IT,"1,2",33,1,3,1,1,4,94,3,,,3,,,4,,,,,,,,,,1,2,1,,2,1,1,2,3,2,,,,,,,2,,,,,,,,3,5,5,1,,
+0,100,394,1,R_8f8wthx5Bm4qi3v,anonymous,IT,"1,2",29,2,3,1,1,4,94,3,,,3,,,4,,,,,,,,,,1,2,1,,2,4,2,3,3,2,,,,,,,2,,,,,,,,3,3,5,2,,
+0,100,1324,1,R_82YfTlMOYUg0i4W,anonymous,ES-ES,"1,2",5,2,2,2,,2,175,2,,Auxiliar de enfermería ,2,3,,4,,,,,,,,,,1,2,"3,4",,2,1,2,2,2,2,,,,,,,1,2,6,,1,5,4,4,3,3,4,4,,
+0,100,341,1,R_2hsYC3YDBvqTqDh,anonymous,ES-ES,"1,2",5,2,2,2,,2,175,3,,,3,,,4,,,,,,,,,,1,2,2,,3,1,2,1,2,2,,,,,,,2,,,,,,,,2,3,4,4,,
+0,100,180,1,R_9BhrpvwNbqkilMw,anonymous,EN,"1,2",6,2,2,2,,1,76,3,,,2,"1,4",,4,,,,,,,,,,1,2,2,,2,1,1,3,2,2,,,,,,,2,,,,,,,,3,5,3,"1,7",,myrielle.winkelmann@gmail.col
+0,100,250,1,R_2Fcuy1742FTkdtD,anonymous,IT,"1,2",4,2,1,2,,2,94,1,Medicina,,2,"3,4",,4,,,,,,,,,,1,2,"4,6",,3,1,5,1,2,2,,,,,,,1,2,6,,1,5,2,4,2,4,4,"4,6",,Carolinaiervolino2@gmail.com
+0,100,233,1,R_2dogBIV3e1UxrZ8,anonymous,NL,"1,2",21,2,2,1,1,4,133,2,,gezondheidszorg,1,3,,3,4,3,,3,2,2,3,2,3,1,2,"2,4",,2,1,1,2,2,2,,,,,,,1,2,2,,1,1,2,3,2,6,6,8,ik weet het niet,ellenselten@outlook.com
+0,100,243,1,R_8uSAbKVX7iH3FT3,anonymous,IT,"1,2",5,2,1,2,,1,94,3,,,2,"1,2,3",,4,,,,,,,,,,1,2,4,,2,4,2,3,3,2,,,,,,,2,,,,,,,,2,3,5,"1,7",,domitilla.leonardi01@gmail.com
+0,100,560,1,R_80isrWodHYEky9X,anonymous,NL,"1,2",25,2,3,1,1,4,133,2,,ketensamenwerking,2,5,vanwege gezondheid een dringend tegenadvies om zwanger te worden,3,5,"2,3,6",,3,2,2,3,2,3,1,2,"1,2,3,6",,2,1,2,2,1,1,2,"2,6",,1,2,3,1,2,"3,6",,1,1,2,3,4,3,5,8,"het is vooral heel veel en de kansen zijn altijd relatief, nooit 100%. Het geeft dus vooral ook een mentale slag, bv. als je denkt dat je kindje wat heeft, maar het niks heeft. Heb je wel je de hele zwangerschap er last van gehad mentaal.",ivana.albertzoon@gmail.com
+0,100,193,1,R_2CVrWin7OTvz4iC,anonymous,IT,"1,2",5,1,1,2,,1,94,3,,,2,1,,4,,,,,,,,,,1,2,1,,3,1,1,1,2,2,,,,,,,2,,,,,,,,2,2,4,"2,4",,
+0,100,446,1,R_8eqaRfnL5sW2kee,anonymous,NL,"1,2",14,2,2,1,1,3,133,3,,,2,5,,3,4,"3,4",,"3,4",2,3,3,2,3,1,2,"1,2",,2,1,1,2,3,2,,,,,,,1,2,4,,1,1,2,3,3,4,5,"4,7",,manoukheijmans@live.nl
+0,100,357,1,R_8FOGCGtfHN7S3sN,anonymous,NL,"1,2",25,2,2,1,1,3,133,3,,,1,2,,3,4,3,,"2,3",2,2,3,2,3,1,2,4,,2,3,1,3,3,2,,,,,,,1,2,1,,1,1,2,3,5,2,3,6,,shae.abou.arab@gmail.com
+0,100,264,1,R_21HrnJwz7nm5bpj,anonymous,NL,"1,2",18,2,3,1,1,3,133,2,,Programmaleider onderwijs en ontwikkeling,2,5,nazorg keizersnee,3,5,"3,4,5",,3,5,2,4,2,3,1,2,4,,2,3,5,2,2,2,,,,,,,2,,,,,,,,5,2,4,8,n.v.t. op mijn situatie,schravenlotte@gmail.com
+0,100,406,1,R_2syR9bAzddzjTHo,anonymous,NL,"1,2",11,2,3,1,1,3,133,3,,,1,"1,2,3",,3,4,"3,5",,3,2,2,3,2,3,1,2,3,,2,1,1,1,3,2,,,,,,,1,2,7,Geen idee,1,5,2,3,3,3,6,8,"Ik vind het niet lastig. Onderzoek is goed, beter weten en een kindje beschermen. Dan het niet weten met alle gevolgen van dien. ",a.l.drost.douma@gmail.com
+0,100,267,1,R_8DSSmbgXiQzV8zx,anonymous,NL,"1,2",18,2,3,1,1,3,133,3,,,1,1,,3,5,"3,4",,3,5,2,4,4,4,1,2,"2,4",,2,1,5,2,3,2,,,,,,,2,,,,,,,,3,3,5,6,,
+0,100,282,1,R_8K8zcg9PzBwTEGZ,anonymous,NL,"1,2",10,2,1,2,,4,133,1,Geneeskunde ,,1,5,"Pcos, later mogelijkheid met zwanger worden ",3,6,"1,2,3,4,6",,3,2,2,3,2,3,1,2,"1,2,3,4,6",,2,1,5,2,3,1,2,6,,2,2,3,1,2,"1,6",,1,1,2,3,3,3,4,"1,4",,
